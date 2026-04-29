@@ -5,11 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dacd9153-2c3e-4bb4-afaf-2bb52efc4fa4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/data/input.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/punctuation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/characters.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/counters.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/word_order.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/utils/word_order_bounds.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/data/input.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/output/output.json" beforeDir="false" afterPath="$PROJECT_DIR$/output/output.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,6 +63,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.editor",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -83,7 +87,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1777477846185</updated>
-      <workItem from="1777477847198" duration="4481000" />
+      <workItem from="1777477847198" duration="17512000" />
     </task>
     <servers />
   </component>

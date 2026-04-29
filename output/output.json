@@ -1,54 +1,4706 @@
 [
     {
         "phrase": "Haec cum dixisset Jesus",
-        "punctuation": ","
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Haec",
+            "2": "cum",
+            "3": "dixisset",
+            "4": "Jesus"
+        },
+        "firstWord": "Haec",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 1
     },
     {
         "phrase": "egressus est cum discipulis suis trans torrentem Cedron",
-        "punctuation": ","
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "egressus",
+            "2": "est",
+            "3": "cum",
+            "4": "discipulis",
+            "5": "suis",
+            "6": "trans",
+            "7": "torrentem",
+            "8": "Cedron"
+        },
+        "firstWord": "egressus",
+        "lastWord": "Cedron",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 2
     },
     {
         "phrase": "ubi erat hortus",
-        "punctuation": ","
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "ubi",
+            "2": "erat",
+            "3": "hortus"
+        },
+        "firstWord": "ubi",
+        "lastWord": "hortus",
+        "characterPhraseNumber": 3,
+        "globalPhraseNumber": 3
     },
     {
-        "phrase": "in quem introivit ipse et discipuli ejus",
-        "punctuation": "."
+        "phrase": "in quem introivit ipse",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "in",
+            "2": "quem",
+            "3": "introivit",
+            "4": "ipse"
+        },
+        "firstWord": "in",
+        "lastWord": "ipse",
+        "characterPhraseNumber": 4,
+        "globalPhraseNumber": 4
+    },
+    {
+        "phrase": "et discipuli ejus",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "discipuli",
+            "3": "ejus"
+        },
+        "firstWord": "et",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 5,
+        "globalPhraseNumber": 5
     },
     {
         "phrase": "Sciebat autem et Judas",
-        "punctuation": ","
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Sciebat",
+            "2": "autem",
+            "3": "et",
+            "4": "Judas"
+        },
+        "firstWord": "Sciebat",
+        "lastWord": "Judas",
+        "characterPhraseNumber": 6,
+        "globalPhraseNumber": 6
     },
     {
         "phrase": "qui tradebat eum",
-        "punctuation": ","
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "qui",
+            "2": "tradebat",
+            "3": "eum"
+        },
+        "firstWord": "qui",
+        "lastWord": "eum",
+        "characterPhraseNumber": 7,
+        "globalPhraseNumber": 7
     },
     {
         "phrase": "locum",
-        "punctuation": ","
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "locum"
+        },
+        "firstWord": "locum",
+        "lastWord": "locum",
+        "characterPhraseNumber": 8,
+        "globalPhraseNumber": 8
     },
     {
         "phrase": "quia frequenter Jesus convenerat illuc cum discipulis suis",
-        "punctuation": "."
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "quia",
+            "2": "frequenter",
+            "3": "Jesus",
+            "4": "convenerat",
+            "5": "illuc",
+            "6": "cum",
+            "7": "discipulis",
+            "8": "suis"
+        },
+        "firstWord": "quia",
+        "lastWord": "suis",
+        "characterPhraseNumber": 9,
+        "globalPhraseNumber": 9
     },
     {
-        "phrase": "Judas ergo cum accepisset cohortem et a pontificibus et pharisaeis ministros",
-        "punctuation": ","
+        "phrase": "Judas ergo cum accepisset cohortem",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Judas",
+            "2": "ergo",
+            "3": "cum",
+            "4": "accepisset",
+            "5": "cohortem"
+        },
+        "firstWord": "Judas",
+        "lastWord": "cohortem",
+        "characterPhraseNumber": 10,
+        "globalPhraseNumber": 10
     },
     {
-        "phrase": "venit illuc cum lanternis et facibus et armis",
-        "punctuation": "."
+        "phrase": "et a pontificibus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "a",
+            "3": "pontificibus"
+        },
+        "firstWord": "et",
+        "lastWord": "pontificibus",
+        "characterPhraseNumber": 11,
+        "globalPhraseNumber": 11
+    },
+    {
+        "phrase": "et pharisaeis ministros",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "pharisaeis",
+            "3": "ministros"
+        },
+        "firstWord": "et",
+        "lastWord": "ministros",
+        "characterPhraseNumber": 12,
+        "globalPhraseNumber": 12
+    },
+    {
+        "phrase": "venit illuc cum lanternis",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "venit",
+            "2": "illuc",
+            "3": "cum",
+            "4": "lanternis"
+        },
+        "firstWord": "venit",
+        "lastWord": "lanternis",
+        "characterPhraseNumber": 13,
+        "globalPhraseNumber": 13
+    },
+    {
+        "phrase": "et facibus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "facibus"
+        },
+        "firstWord": "et",
+        "lastWord": "facibus",
+        "characterPhraseNumber": 14,
+        "globalPhraseNumber": 14
+    },
+    {
+        "phrase": "et armis",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "armis"
+        },
+        "firstWord": "et",
+        "lastWord": "armis",
+        "characterPhraseNumber": 15,
+        "globalPhraseNumber": 15
     },
     {
         "phrase": "Jesus itaque sciens omnia",
-        "punctuation": ","
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Jesus",
+            "2": "itaque",
+            "3": "sciens",
+            "4": "omnia"
+        },
+        "firstWord": "Jesus",
+        "lastWord": "omnia",
+        "characterPhraseNumber": 16,
+        "globalPhraseNumber": 16
     },
     {
-        "phrase": "quae ventura erant super eum",
-        "punctuation": ","
+        "phrase": "quae ventura erant super eum processit",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "quae",
+            "2": "ventura",
+            "3": "erant",
+            "4": "super",
+            "5": "eum",
+            "6": "processit"
+        },
+        "firstWord": "quae",
+        "lastWord": "processit",
+        "characterPhraseNumber": 17,
+        "globalPhraseNumber": 17
     },
     {
-        "phrase": "processit et dixit eis",
-        "punctuation": ":"
+        "phrase": "et dixit eis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dixit",
+            "3": "eis"
+        },
+        "firstWord": "et",
+        "lastWord": "eis",
+        "characterPhraseNumber": 18,
+        "globalPhraseNumber": 18
+    },
+    {
+        "phrase": "Quem quaeritis",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Quem",
+            "2": "quaeritis"
+        },
+        "firstWord": "Quem",
+        "lastWord": "quaeritis",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 19
+    },
+    {
+        "phrase": "Responderunt ei",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Responderunt",
+            "2": "ei"
+        },
+        "firstWord": "Responderunt",
+        "lastWord": "ei",
+        "characterPhraseNumber": 19,
+        "globalPhraseNumber": 20
+    },
+    {
+        "phrase": "Jesum Nazarenum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Jesum",
+            "2": "Nazarenum"
+        },
+        "firstWord": "Jesum",
+        "lastWord": "Nazarenum",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 21
+    },
+    {
+        "phrase": "Dicit eis Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicit",
+            "2": "eis",
+            "3": "Jesus"
+        },
+        "firstWord": "Dicit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 20,
+        "globalPhraseNumber": 22
+    },
+    {
+        "phrase": "Ego sum",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Ego",
+            "2": "sum"
+        },
+        "firstWord": "Ego",
+        "lastWord": "sum",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 23
+    },
+    {
+        "phrase": "Stabat autem et Judas",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Stabat",
+            "2": "autem",
+            "3": "et",
+            "4": "Judas"
+        },
+        "firstWord": "Stabat",
+        "lastWord": "Judas",
+        "characterPhraseNumber": 21,
+        "globalPhraseNumber": 24
+    },
+    {
+        "phrase": "qui tradebat eum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "qui",
+            "2": "tradebat",
+            "3": "eum"
+        },
+        "firstWord": "qui",
+        "lastWord": "eum",
+        "characterPhraseNumber": 22,
+        "globalPhraseNumber": 25
+    },
+    {
+        "phrase": "cum ipsis",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "cum",
+            "2": "ipsis"
+        },
+        "firstWord": "cum",
+        "lastWord": "ipsis",
+        "characterPhraseNumber": 23,
+        "globalPhraseNumber": 26
+    },
+    {
+        "phrase": "Ut ergo dixit eis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Ut",
+            "2": "ergo",
+            "3": "dixit",
+            "4": "eis"
+        },
+        "firstWord": "Ut",
+        "lastWord": "eis",
+        "characterPhraseNumber": 24,
+        "globalPhraseNumber": 27
+    },
+    {
+        "phrase": "Ego sum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Ego",
+            "2": "sum"
+        },
+        "firstWord": "Ego",
+        "lastWord": "sum",
+        "characterPhraseNumber": 25,
+        "globalPhraseNumber": 28
+    },
+    {
+        "phrase": "abierunt retrorsum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "abierunt",
+            "2": "retrorsum"
+        },
+        "firstWord": "abierunt",
+        "lastWord": "retrorsum",
+        "characterPhraseNumber": 26,
+        "globalPhraseNumber": 29
+    },
+    {
+        "phrase": "et ceciderunt in terram",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "ceciderunt",
+            "3": "in",
+            "4": "terram"
+        },
+        "firstWord": "et",
+        "lastWord": "terram",
+        "characterPhraseNumber": 27,
+        "globalPhraseNumber": 30
+    },
+    {
+        "phrase": "Iterum ergo interrogavit eos",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Iterum",
+            "2": "ergo",
+            "3": "interrogavit",
+            "4": "eos"
+        },
+        "firstWord": "Iterum",
+        "lastWord": "eos",
+        "characterPhraseNumber": 28,
+        "globalPhraseNumber": 31
+    },
+    {
+        "phrase": "Quem quaeritis",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Quem",
+            "2": "quaeritis"
+        },
+        "firstWord": "Quem",
+        "lastWord": "quaeritis",
+        "characterPhraseNumber": 3,
+        "globalPhraseNumber": 32
+    },
+    {
+        "phrase": "Illi autem dixerunt",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Illi",
+            "2": "autem",
+            "3": "dixerunt"
+        },
+        "firstWord": "Illi",
+        "lastWord": "dixerunt",
+        "characterPhraseNumber": 29,
+        "globalPhraseNumber": 33
+    },
+    {
+        "phrase": "Jesum Nazarenum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Jesum",
+            "2": "Nazarenum"
+        },
+        "firstWord": "Jesum",
+        "lastWord": "Nazarenum",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 34
+    },
+    {
+        "phrase": "Respondit Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "Jesus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 30,
+        "globalPhraseNumber": 35
+    },
+    {
+        "phrase": "Dixi vobis",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Dixi",
+            "2": "vobis"
+        },
+        "firstWord": "Dixi",
+        "lastWord": "vobis",
+        "characterPhraseNumber": 4,
+        "globalPhraseNumber": 36
+    },
+    {
+        "phrase": "quia ego sum",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "quia",
+            "2": "ego",
+            "3": "sum"
+        },
+        "firstWord": "quia",
+        "lastWord": "sum",
+        "characterPhraseNumber": 5,
+        "globalPhraseNumber": 37
+    },
+    {
+        "phrase": "Si ergo me quaeritis",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Si",
+            "2": "ergo",
+            "3": "me",
+            "4": "quaeritis"
+        },
+        "firstWord": "Si",
+        "lastWord": "quaeritis",
+        "characterPhraseNumber": 6,
+        "globalPhraseNumber": 38
+    },
+    {
+        "phrase": "sinite hos abire",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "sinite",
+            "2": "hos",
+            "3": "abire"
+        },
+        "firstWord": "sinite",
+        "lastWord": "abire",
+        "characterPhraseNumber": 7,
+        "globalPhraseNumber": 39
+    },
+    {
+        "phrase": "Ut impleretur sermo",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Ut",
+            "2": "impleretur",
+            "3": "sermo"
+        },
+        "firstWord": "Ut",
+        "lastWord": "sermo",
+        "characterPhraseNumber": 31,
+        "globalPhraseNumber": 40
+    },
+    {
+        "phrase": "quem dixit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "quem",
+            "2": "dixit"
+        },
+        "firstWord": "quem",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 32,
+        "globalPhraseNumber": 41
+    },
+    {
+        "phrase": "Quia quos dedisti mihi",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Quia",
+            "2": "quos",
+            "3": "dedisti",
+            "4": "mihi"
+        },
+        "firstWord": "Quia",
+        "lastWord": "mihi",
+        "characterPhraseNumber": 33,
+        "globalPhraseNumber": 42
+    },
+    {
+        "phrase": "non perdidi ex eis quemquam",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "non",
+            "2": "perdidi",
+            "3": "ex",
+            "4": "eis",
+            "5": "quemquam"
+        },
+        "firstWord": "non",
+        "lastWord": "quemquam",
+        "characterPhraseNumber": 34,
+        "globalPhraseNumber": 43
+    },
+    {
+        "phrase": "Simon ergo Petrus habens gladium eduxit eum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Simon",
+            "2": "ergo",
+            "3": "Petrus",
+            "4": "habens",
+            "5": "gladium",
+            "6": "eduxit",
+            "7": "eum"
+        },
+        "firstWord": "Simon",
+        "lastWord": "eum",
+        "characterPhraseNumber": 35,
+        "globalPhraseNumber": 44
+    },
+    {
+        "phrase": "et percussit pontificis servum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "percussit",
+            "3": "pontificis",
+            "4": "servum"
+        },
+        "firstWord": "et",
+        "lastWord": "servum",
+        "characterPhraseNumber": 36,
+        "globalPhraseNumber": 45
+    },
+    {
+        "phrase": "et abscidit auriculam ejus dexteram",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "abscidit",
+            "3": "auriculam",
+            "4": "ejus",
+            "5": "dexteram"
+        },
+        "firstWord": "et",
+        "lastWord": "dexteram",
+        "characterPhraseNumber": 37,
+        "globalPhraseNumber": 46
+    },
+    {
+        "phrase": "Erat autem nomen servo Malchus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "nomen",
+            "4": "servo",
+            "5": "Malchus"
+        },
+        "firstWord": "Erat",
+        "lastWord": "Malchus",
+        "characterPhraseNumber": 38,
+        "globalPhraseNumber": 47
+    },
+    {
+        "phrase": "Dixit ergo Jesus Petro",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dixit",
+            "2": "ergo",
+            "3": "Jesus",
+            "4": "Petro"
+        },
+        "firstWord": "Dixit",
+        "lastWord": "Petro",
+        "characterPhraseNumber": 39,
+        "globalPhraseNumber": 48
+    },
+    {
+        "phrase": "Mitte gladium tuum in vaginam",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Mitte",
+            "2": "gladium",
+            "3": "tuum",
+            "4": "in",
+            "5": "vaginam"
+        },
+        "firstWord": "Mitte",
+        "lastWord": "vaginam",
+        "characterPhraseNumber": 8,
+        "globalPhraseNumber": 49
+    },
+    {
+        "phrase": "Calicem",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Calicem"
+        },
+        "firstWord": "Calicem",
+        "lastWord": "Calicem",
+        "characterPhraseNumber": 9,
+        "globalPhraseNumber": 50
+    },
+    {
+        "phrase": "quem dedit mihi Pater",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "quem",
+            "2": "dedit",
+            "3": "mihi",
+            "4": "Pater"
+        },
+        "firstWord": "quem",
+        "lastWord": "Pater",
+        "characterPhraseNumber": 10,
+        "globalPhraseNumber": 51
+    },
+    {
+        "phrase": "non bibam illum",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "non",
+            "2": "bibam",
+            "3": "illum"
+        },
+        "firstWord": "non",
+        "lastWord": "illum",
+        "characterPhraseNumber": 11,
+        "globalPhraseNumber": 52
+    },
+    {
+        "phrase": "Cohors ergo",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Cohors",
+            "2": "ergo"
+        },
+        "firstWord": "Cohors",
+        "lastWord": "ergo",
+        "characterPhraseNumber": 40,
+        "globalPhraseNumber": 53
+    },
+    {
+        "phrase": "et tribunus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "tribunus"
+        },
+        "firstWord": "et",
+        "lastWord": "tribunus",
+        "characterPhraseNumber": 41,
+        "globalPhraseNumber": 54
+    },
+    {
+        "phrase": "et ministri Judaeorum comprehenderunt Jesum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "ministri",
+            "3": "Judaeorum",
+            "4": "comprehenderunt",
+            "5": "Jesum"
+        },
+        "firstWord": "et",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 42,
+        "globalPhraseNumber": 55
+    },
+    {
+        "phrase": "et ligaverunt eum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "ligaverunt",
+            "3": "eum"
+        },
+        "firstWord": "et",
+        "lastWord": "eum",
+        "characterPhraseNumber": 43,
+        "globalPhraseNumber": 56
+    },
+    {
+        "phrase": "Et adduxerunt eum ad Annam primum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "adduxerunt",
+            "3": "eum",
+            "4": "ad",
+            "5": "Annam",
+            "6": "primum"
+        },
+        "firstWord": "Et",
+        "lastWord": "primum",
+        "characterPhraseNumber": 44,
+        "globalPhraseNumber": 57
+    },
+    {
+        "phrase": "erat enim socer Caiphae",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "erat",
+            "2": "enim",
+            "3": "socer",
+            "4": "Caiphae"
+        },
+        "firstWord": "erat",
+        "lastWord": "Caiphae",
+        "characterPhraseNumber": 45,
+        "globalPhraseNumber": 58
+    },
+    {
+        "phrase": "qui erat pontifex anni illius",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "qui",
+            "2": "erat",
+            "3": "pontifex",
+            "4": "anni",
+            "5": "illius"
+        },
+        "firstWord": "qui",
+        "lastWord": "illius",
+        "characterPhraseNumber": 46,
+        "globalPhraseNumber": 59
+    },
+    {
+        "phrase": "Erat autem Caiphas",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "Caiphas"
+        },
+        "firstWord": "Erat",
+        "lastWord": "Caiphas",
+        "characterPhraseNumber": 47,
+        "globalPhraseNumber": 60
+    },
+    {
+        "phrase": "qui consilium dederat Judaeis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "qui",
+            "2": "consilium",
+            "3": "dederat",
+            "4": "Judaeis"
+        },
+        "firstWord": "qui",
+        "lastWord": "Judaeis",
+        "characterPhraseNumber": 48,
+        "globalPhraseNumber": 61
+    },
+    {
+        "phrase": "Quia expedit",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Quia",
+            "2": "expedit"
+        },
+        "firstWord": "Quia",
+        "lastWord": "expedit",
+        "characterPhraseNumber": 49,
+        "globalPhraseNumber": 62
+    },
+    {
+        "phrase": "unum hominem mori pro populo",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "unum",
+            "2": "hominem",
+            "3": "mori",
+            "4": "pro",
+            "5": "populo"
+        },
+        "firstWord": "unum",
+        "lastWord": "populo",
+        "characterPhraseNumber": 50,
+        "globalPhraseNumber": 63
+    },
+    {
+        "phrase": "Sequebatur autem Jesum Simon Petrus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Sequebatur",
+            "2": "autem",
+            "3": "Jesum",
+            "4": "Simon",
+            "5": "Petrus"
+        },
+        "firstWord": "Sequebatur",
+        "lastWord": "Petrus",
+        "characterPhraseNumber": 51,
+        "globalPhraseNumber": 64
+    },
+    {
+        "phrase": "et alius discipulus",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "alius",
+            "3": "discipulus"
+        },
+        "firstWord": "et",
+        "lastWord": "discipulus",
+        "characterPhraseNumber": 52,
+        "globalPhraseNumber": 65
+    },
+    {
+        "phrase": "Discipulus autem ille erat notus pontifici",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Discipulus",
+            "2": "autem",
+            "3": "ille",
+            "4": "erat",
+            "5": "notus",
+            "6": "pontifici"
+        },
+        "firstWord": "Discipulus",
+        "lastWord": "pontifici",
+        "characterPhraseNumber": 53,
+        "globalPhraseNumber": 66
+    },
+    {
+        "phrase": "et introivit cum Jesu in atrium pontificis",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "introivit",
+            "3": "cum",
+            "4": "Jesu",
+            "5": "in",
+            "6": "atrium",
+            "7": "pontificis"
+        },
+        "firstWord": "et",
+        "lastWord": "pontificis",
+        "characterPhraseNumber": 54,
+        "globalPhraseNumber": 67
+    },
+    {
+        "phrase": "Petrus autem stabat ad ostium foris",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Petrus",
+            "2": "autem",
+            "3": "stabat",
+            "4": "ad",
+            "5": "ostium",
+            "6": "foris"
+        },
+        "firstWord": "Petrus",
+        "lastWord": "foris",
+        "characterPhraseNumber": 55,
+        "globalPhraseNumber": 68
+    },
+    {
+        "phrase": "Exivit ergo discipulus alius",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Exivit",
+            "2": "ergo",
+            "3": "discipulus",
+            "4": "alius"
+        },
+        "firstWord": "Exivit",
+        "lastWord": "alius",
+        "characterPhraseNumber": 56,
+        "globalPhraseNumber": 69
+    },
+    {
+        "phrase": "qui erat notus pontifici",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "qui",
+            "2": "erat",
+            "3": "notus",
+            "4": "pontifici"
+        },
+        "firstWord": "qui",
+        "lastWord": "pontifici",
+        "characterPhraseNumber": 57,
+        "globalPhraseNumber": 70
+    },
+    {
+        "phrase": "et dixit ostiariae",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dixit",
+            "3": "ostiariae"
+        },
+        "firstWord": "et",
+        "lastWord": "ostiariae",
+        "characterPhraseNumber": 58,
+        "globalPhraseNumber": 71
+    },
+    {
+        "phrase": "et introduxit Petrum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "introduxit",
+            "3": "Petrum"
+        },
+        "firstWord": "et",
+        "lastWord": "Petrum",
+        "characterPhraseNumber": 59,
+        "globalPhraseNumber": 72
+    },
+    {
+        "phrase": "Dixit ergo Petro ancilla ostiaria",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dixit",
+            "2": "ergo",
+            "3": "Petro",
+            "4": "ancilla",
+            "5": "ostiaria"
+        },
+        "firstWord": "Dixit",
+        "lastWord": "ostiaria",
+        "characterPhraseNumber": 60,
+        "globalPhraseNumber": 73
+    },
+    {
+        "phrase": "Numquid et tu ex discipulis es hominis istius",
+        "punctuation": "?",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Numquid",
+            "2": "et",
+            "3": "tu",
+            "4": "ex",
+            "5": "discipulis",
+            "6": "es",
+            "7": "hominis",
+            "8": "istius"
+        },
+        "firstWord": "Numquid",
+        "lastWord": "istius",
+        "characterPhraseNumber": 3,
+        "globalPhraseNumber": 74
+    },
+    {
+        "phrase": "Dicit ille",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicit",
+            "2": "ille"
+        },
+        "firstWord": "Dicit",
+        "lastWord": "ille",
+        "characterPhraseNumber": 61,
+        "globalPhraseNumber": 75
+    },
+    {
+        "phrase": "Non sum",
+        "punctuation": ".",
+        "character": "PETRUS",
+        "wordOrder": {
+            "1": "Non",
+            "2": "sum"
+        },
+        "firstWord": "Non",
+        "lastWord": "sum",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 76
+    },
+    {
+        "phrase": "Stabant autem servi",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Stabant",
+            "2": "autem",
+            "3": "servi"
+        },
+        "firstWord": "Stabant",
+        "lastWord": "servi",
+        "characterPhraseNumber": 62,
+        "globalPhraseNumber": 77
+    },
+    {
+        "phrase": "et ministri ad prunas",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "ministri",
+            "3": "ad",
+            "4": "prunas"
+        },
+        "firstWord": "et",
+        "lastWord": "prunas",
+        "characterPhraseNumber": 63,
+        "globalPhraseNumber": 78
+    },
+    {
+        "phrase": "quia frigus erat",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "quia",
+            "2": "frigus",
+            "3": "erat"
+        },
+        "firstWord": "quia",
+        "lastWord": "erat",
+        "characterPhraseNumber": 64,
+        "globalPhraseNumber": 79
+    },
+    {
+        "phrase": "et caleficiebant se",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "caleficiebant",
+            "3": "se"
+        },
+        "firstWord": "et",
+        "lastWord": "se",
+        "characterPhraseNumber": 65,
+        "globalPhraseNumber": 80
+    },
+    {
+        "phrase": "erat autem cum eis et Petrus stans",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "erat",
+            "2": "autem",
+            "3": "cum",
+            "4": "eis",
+            "5": "et",
+            "6": "Petrus",
+            "7": "stans"
+        },
+        "firstWord": "erat",
+        "lastWord": "stans",
+        "characterPhraseNumber": 66,
+        "globalPhraseNumber": 81
+    },
+    {
+        "phrase": "et calefaciens se",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "calefaciens",
+            "3": "se"
+        },
+        "firstWord": "et",
+        "lastWord": "se",
+        "characterPhraseNumber": 67,
+        "globalPhraseNumber": 82
+    },
+    {
+        "phrase": "Pontifex ergo interrogavit Jesum de discipulis suis",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Pontifex",
+            "2": "ergo",
+            "3": "interrogavit",
+            "4": "Jesum",
+            "5": "de",
+            "6": "discipulis",
+            "7": "suis"
+        },
+        "firstWord": "Pontifex",
+        "lastWord": "suis",
+        "characterPhraseNumber": 68,
+        "globalPhraseNumber": 83
+    },
+    {
+        "phrase": "et de doctrina ejus",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "de",
+            "3": "doctrina",
+            "4": "ejus"
+        },
+        "firstWord": "et",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 69,
+        "globalPhraseNumber": 84
+    },
+    {
+        "phrase": "Respondit ei Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "ei",
+            "3": "Jesus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 70,
+        "globalPhraseNumber": 85
+    },
+    {
+        "phrase": "Ego palam locutus sum mundo",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Ego",
+            "2": "palam",
+            "3": "locutus",
+            "4": "sum",
+            "5": "mundo"
+        },
+        "firstWord": "Ego",
+        "lastWord": "mundo",
+        "characterPhraseNumber": 12,
+        "globalPhraseNumber": 86
+    },
+    {
+        "phrase": "ego semper docui in Synagoga",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "ego",
+            "2": "semper",
+            "3": "docui",
+            "4": "in",
+            "5": "Synagoga"
+        },
+        "firstWord": "ego",
+        "lastWord": "Synagoga",
+        "characterPhraseNumber": 13,
+        "globalPhraseNumber": 87
+    },
+    {
+        "phrase": "et in templo",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "in",
+            "3": "templo"
+        },
+        "firstWord": "et",
+        "lastWord": "templo",
+        "characterPhraseNumber": 14,
+        "globalPhraseNumber": 88
+    },
+    {
+        "phrase": "quo omnes Judaei conveniunt",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "quo",
+            "2": "omnes",
+            "3": "Judaei",
+            "4": "conveniunt"
+        },
+        "firstWord": "quo",
+        "lastWord": "conveniunt",
+        "characterPhraseNumber": 15,
+        "globalPhraseNumber": 89
+    },
+    {
+        "phrase": "et in occulto locutus sum nihil",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "in",
+            "3": "occulto",
+            "4": "locutus",
+            "5": "sum",
+            "6": "nihil"
+        },
+        "firstWord": "et",
+        "lastWord": "nihil",
+        "characterPhraseNumber": 16,
+        "globalPhraseNumber": 90
+    },
+    {
+        "phrase": "Quid me interrogas",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Quid",
+            "2": "me",
+            "3": "interrogas"
+        },
+        "firstWord": "Quid",
+        "lastWord": "interrogas",
+        "characterPhraseNumber": 17,
+        "globalPhraseNumber": 91
+    },
+    {
+        "phrase": "Interroga eos",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Interroga",
+            "2": "eos"
+        },
+        "firstWord": "Interroga",
+        "lastWord": "eos",
+        "characterPhraseNumber": 18,
+        "globalPhraseNumber": 92
+    },
+    {
+        "phrase": "qui audierunt quid locutus sum ipsis",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "qui",
+            "2": "audierunt",
+            "3": "quid",
+            "4": "locutus",
+            "5": "sum",
+            "6": "ipsis"
+        },
+        "firstWord": "qui",
+        "lastWord": "ipsis",
+        "characterPhraseNumber": 19,
+        "globalPhraseNumber": 93
+    },
+    {
+        "phrase": "ecce hi sciunt quae dixerim ego",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "ecce",
+            "2": "hi",
+            "3": "sciunt",
+            "4": "quae",
+            "5": "dixerim",
+            "6": "ego"
+        },
+        "firstWord": "ecce",
+        "lastWord": "ego",
+        "characterPhraseNumber": 20,
+        "globalPhraseNumber": 94
+    },
+    {
+        "phrase": "Haec autem cum dixisset",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Haec",
+            "2": "autem",
+            "3": "cum",
+            "4": "dixisset"
+        },
+        "firstWord": "Haec",
+        "lastWord": "dixisset",
+        "characterPhraseNumber": 71,
+        "globalPhraseNumber": 95
+    },
+    {
+        "phrase": "unus assistens ministrorum dedit alapam Jesu",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "unus",
+            "2": "assistens",
+            "3": "ministrorum",
+            "4": "dedit",
+            "5": "alapam",
+            "6": "Jesu"
+        },
+        "firstWord": "unus",
+        "lastWord": "Jesu",
+        "characterPhraseNumber": 72,
+        "globalPhraseNumber": 96
+    },
+    {
+        "phrase": "dicens",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "dicens"
+        },
+        "firstWord": "dicens",
+        "lastWord": "dicens",
+        "characterPhraseNumber": 73,
+        "globalPhraseNumber": 97
+    },
+    {
+        "phrase": "Sic respondes pontifici",
+        "punctuation": "?",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Sic",
+            "2": "respondes",
+            "3": "pontifici"
+        },
+        "firstWord": "Sic",
+        "lastWord": "pontifici",
+        "characterPhraseNumber": 4,
+        "globalPhraseNumber": 98
+    },
+    {
+        "phrase": "Respondit ei Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "ei",
+            "3": "Jesus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 74,
+        "globalPhraseNumber": 99
+    },
+    {
+        "phrase": "Si male locutus sum",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Si",
+            "2": "male",
+            "3": "locutus",
+            "4": "sum"
+        },
+        "firstWord": "Si",
+        "lastWord": "sum",
+        "characterPhraseNumber": 21,
+        "globalPhraseNumber": 100
+    },
+    {
+        "phrase": "testimonium perhibe de malo",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "testimonium",
+            "2": "perhibe",
+            "3": "de",
+            "4": "malo"
+        },
+        "firstWord": "testimonium",
+        "lastWord": "malo",
+        "characterPhraseNumber": 22,
+        "globalPhraseNumber": 101
+    },
+    {
+        "phrase": "si autem bene",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "si",
+            "2": "autem",
+            "3": "bene"
+        },
+        "firstWord": "si",
+        "lastWord": "bene",
+        "characterPhraseNumber": 23,
+        "globalPhraseNumber": 102
+    },
+    {
+        "phrase": "quid me caedis",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "quid",
+            "2": "me",
+            "3": "caedis"
+        },
+        "firstWord": "quid",
+        "lastWord": "caedis",
+        "characterPhraseNumber": 24,
+        "globalPhraseNumber": 103
+    },
+    {
+        "phrase": "Et misit eum Annas ligatum ad Caipham pontificem",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "misit",
+            "3": "eum",
+            "4": "Annas",
+            "5": "ligatum",
+            "6": "ad",
+            "7": "Caipham",
+            "8": "pontificem"
+        },
+        "firstWord": "Et",
+        "lastWord": "pontificem",
+        "characterPhraseNumber": 75,
+        "globalPhraseNumber": 104
+    },
+    {
+        "phrase": "Erat autem Simon Petrus stans",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "Simon",
+            "4": "Petrus",
+            "5": "stans"
+        },
+        "firstWord": "Erat",
+        "lastWord": "stans",
+        "characterPhraseNumber": 76,
+        "globalPhraseNumber": 105
+    },
+    {
+        "phrase": "et calefaciens se",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "calefaciens",
+            "3": "se"
+        },
+        "firstWord": "et",
+        "lastWord": "se",
+        "characterPhraseNumber": 77,
+        "globalPhraseNumber": 106
+    },
+    {
+        "phrase": "Dixerunt ergo ei",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dixerunt",
+            "2": "ergo",
+            "3": "ei"
+        },
+        "firstWord": "Dixerunt",
+        "lastWord": "ei",
+        "characterPhraseNumber": 78,
+        "globalPhraseNumber": 107
+    },
+    {
+        "phrase": "Numquid et tu ex discipulis ejus es",
+        "punctuation": "?",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Numquid",
+            "2": "et",
+            "3": "tu",
+            "4": "ex",
+            "5": "discipulis",
+            "6": "ejus",
+            "7": "es"
+        },
+        "firstWord": "Numquid",
+        "lastWord": "es",
+        "characterPhraseNumber": 5,
+        "globalPhraseNumber": 108
+    },
+    {
+        "phrase": "Negavit ille",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Negavit",
+            "2": "ille"
+        },
+        "firstWord": "Negavit",
+        "lastWord": "ille",
+        "characterPhraseNumber": 79,
+        "globalPhraseNumber": 109
+    },
+    {
+        "phrase": "et dixit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dixit"
+        },
+        "firstWord": "et",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 80,
+        "globalPhraseNumber": 110
+    },
+    {
+        "phrase": "Non sum",
+        "punctuation": ".",
+        "character": "PETRUS",
+        "wordOrder": {
+            "1": "Non",
+            "2": "sum"
+        },
+        "firstWord": "Non",
+        "lastWord": "sum",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 111
+    },
+    {
+        "phrase": "Dicit ei unus ex servis pontificis",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicit",
+            "2": "ei",
+            "3": "unus",
+            "4": "ex",
+            "5": "servis",
+            "6": "pontificis"
+        },
+        "firstWord": "Dicit",
+        "lastWord": "pontificis",
+        "characterPhraseNumber": 81,
+        "globalPhraseNumber": 112
+    },
+    {
+        "phrase": "cognatus ejus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "cognatus",
+            "2": "ejus"
+        },
+        "firstWord": "cognatus",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 82,
+        "globalPhraseNumber": 113
+    },
+    {
+        "phrase": "cujus abscidit Petrus auriculam",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "cujus",
+            "2": "abscidit",
+            "3": "Petrus",
+            "4": "auriculam"
+        },
+        "firstWord": "cujus",
+        "lastWord": "auriculam",
+        "characterPhraseNumber": 83,
+        "globalPhraseNumber": 114
+    },
+    {
+        "phrase": "Nonne ego te vidi in horto cum illo",
+        "punctuation": "?",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Nonne",
+            "2": "ego",
+            "3": "te",
+            "4": "vidi",
+            "5": "in",
+            "6": "horto",
+            "7": "cum",
+            "8": "illo"
+        },
+        "firstWord": "Nonne",
+        "lastWord": "illo",
+        "characterPhraseNumber": 6,
+        "globalPhraseNumber": 115
+    },
+    {
+        "phrase": "Iterum ergo negavit Petrus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Iterum",
+            "2": "ergo",
+            "3": "negavit",
+            "4": "Petrus"
+        },
+        "firstWord": "Iterum",
+        "lastWord": "Petrus",
+        "characterPhraseNumber": 84,
+        "globalPhraseNumber": 116
+    },
+    {
+        "phrase": "et statim gallus cantavit",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "statim",
+            "3": "gallus",
+            "4": "cantavit"
+        },
+        "firstWord": "et",
+        "lastWord": "cantavit",
+        "characterPhraseNumber": 85,
+        "globalPhraseNumber": 117
+    },
+    {
+        "phrase": "Adducunt ergo Jesum a Caipha in praetorium",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Adducunt",
+            "2": "ergo",
+            "3": "Jesum",
+            "4": "a",
+            "5": "Caipha",
+            "6": "in",
+            "7": "praetorium"
+        },
+        "firstWord": "Adducunt",
+        "lastWord": "praetorium",
+        "characterPhraseNumber": 86,
+        "globalPhraseNumber": 118
+    },
+    {
+        "phrase": "Erat autem mane",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "mane"
+        },
+        "firstWord": "Erat",
+        "lastWord": "mane",
+        "characterPhraseNumber": 87,
+        "globalPhraseNumber": 119
+    },
+    {
+        "phrase": "et ipsi non introierunt in praetorium",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "ipsi",
+            "3": "non",
+            "4": "introierunt",
+            "5": "in",
+            "6": "praetorium"
+        },
+        "firstWord": "et",
+        "lastWord": "praetorium",
+        "characterPhraseNumber": 88,
+        "globalPhraseNumber": 120
+    },
+    {
+        "phrase": "ut non contaminarentur",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "ut",
+            "2": "non",
+            "3": "contaminarentur"
+        },
+        "firstWord": "ut",
+        "lastWord": "contaminarentur",
+        "characterPhraseNumber": 89,
+        "globalPhraseNumber": 121
+    },
+    {
+        "phrase": "sed manducarent Pascha",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "sed",
+            "2": "manducarent",
+            "3": "Pascha"
+        },
+        "firstWord": "sed",
+        "lastWord": "Pascha",
+        "characterPhraseNumber": 90,
+        "globalPhraseNumber": 122
+    },
+    {
+        "phrase": "Exivit ergo Pilatus ad eos foras",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Exivit",
+            "2": "ergo",
+            "3": "Pilatus",
+            "4": "ad",
+            "5": "eos",
+            "6": "foras"
+        },
+        "firstWord": "Exivit",
+        "lastWord": "foras",
+        "characterPhraseNumber": 91,
+        "globalPhraseNumber": 123
+    },
+    {
+        "phrase": "et dixit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dixit"
+        },
+        "firstWord": "et",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 92,
+        "globalPhraseNumber": 124
+    },
+    {
+        "phrase": "Quam accusationem affertis adversus hominem hunc",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Quam",
+            "2": "accusationem",
+            "3": "affertis",
+            "4": "adversus",
+            "5": "hominem",
+            "6": "hunc"
+        },
+        "firstWord": "Quam",
+        "lastWord": "hunc",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 125
+    },
+    {
+        "phrase": "Responderunt",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Responderunt"
+        },
+        "firstWord": "Responderunt",
+        "lastWord": "Responderunt",
+        "characterPhraseNumber": 93,
+        "globalPhraseNumber": 126
+    },
+    {
+        "phrase": "et dixerunt ei",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dixerunt",
+            "3": "ei"
+        },
+        "firstWord": "et",
+        "lastWord": "ei",
+        "characterPhraseNumber": 94,
+        "globalPhraseNumber": 127
+    },
+    {
+        "phrase": "Si non esset hic malefactor",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Si",
+            "2": "non",
+            "3": "esset",
+            "4": "hic",
+            "5": "malefactor"
+        },
+        "firstWord": "Si",
+        "lastWord": "malefactor",
+        "characterPhraseNumber": 7,
+        "globalPhraseNumber": 128
+    },
+    {
+        "phrase": "non tibi tradidissemus eum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "non",
+            "2": "tibi",
+            "3": "tradidissemus",
+            "4": "eum"
+        },
+        "firstWord": "non",
+        "lastWord": "eum",
+        "characterPhraseNumber": 8,
+        "globalPhraseNumber": 129
+    },
+    {
+        "phrase": "Dixit ergo eis Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dixit",
+            "2": "ergo",
+            "3": "eis",
+            "4": "Pilatus"
+        },
+        "firstWord": "Dixit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 95,
+        "globalPhraseNumber": 130
+    },
+    {
+        "phrase": "Accipite eum vos",
+        "punctuation": ",",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Accipite",
+            "2": "eum",
+            "3": "vos"
+        },
+        "firstWord": "Accipite",
+        "lastWord": "vos",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 131
+    },
+    {
+        "phrase": "et secundum legem vestram judicate eum",
+        "punctuation": ":",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "secundum",
+            "3": "legem",
+            "4": "vestram",
+            "5": "judicate",
+            "6": "eum"
+        },
+        "firstWord": "et",
+        "lastWord": "eum",
+        "characterPhraseNumber": 3,
+        "globalPhraseNumber": 132
+    },
+    {
+        "phrase": "Dixerunt ergo ei Judaei",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dixerunt",
+            "2": "ergo",
+            "3": "ei",
+            "4": "Judaei"
+        },
+        "firstWord": "Dixerunt",
+        "lastWord": "Judaei",
+        "characterPhraseNumber": 96,
+        "globalPhraseNumber": 133
+    },
+    {
+        "phrase": "Nobis non licet interficere quemquam",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Nobis",
+            "2": "non",
+            "3": "licet",
+            "4": "interficere",
+            "5": "quemquam"
+        },
+        "firstWord": "Nobis",
+        "lastWord": "quemquam",
+        "characterPhraseNumber": 9,
+        "globalPhraseNumber": 134
+    },
+    {
+        "phrase": "Ut sermo Jesu impleretur",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Ut",
+            "2": "sermo",
+            "3": "Jesu",
+            "4": "impleretur"
+        },
+        "firstWord": "Ut",
+        "lastWord": "impleretur",
+        "characterPhraseNumber": 97,
+        "globalPhraseNumber": 135
+    },
+    {
+        "phrase": "quem dixit",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "quem",
+            "2": "dixit"
+        },
+        "firstWord": "quem",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 98,
+        "globalPhraseNumber": 136
+    },
+    {
+        "phrase": "significans qua morte esset moriturus",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "significans",
+            "2": "qua",
+            "3": "morte",
+            "4": "esset",
+            "5": "moriturus"
+        },
+        "firstWord": "significans",
+        "lastWord": "moriturus",
+        "characterPhraseNumber": 99,
+        "globalPhraseNumber": 137
+    },
+    {
+        "phrase": "Introivit ergo iterum in praetorium Pilatus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Introivit",
+            "2": "ergo",
+            "3": "iterum",
+            "4": "in",
+            "5": "praetorium",
+            "6": "Pilatus"
+        },
+        "firstWord": "Introivit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 100,
+        "globalPhraseNumber": 138
+    },
+    {
+        "phrase": "et vocavit Jesum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "vocavit",
+            "3": "Jesum"
+        },
+        "firstWord": "et",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 101,
+        "globalPhraseNumber": 139
+    },
+    {
+        "phrase": "et dixit ei",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dixit",
+            "3": "ei"
+        },
+        "firstWord": "et",
+        "lastWord": "ei",
+        "characterPhraseNumber": 102,
+        "globalPhraseNumber": 140
+    },
+    {
+        "phrase": "Tu es rex Judaeorum",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Tu",
+            "2": "es",
+            "3": "rex",
+            "4": "Judaeorum"
+        },
+        "firstWord": "Tu",
+        "lastWord": "Judaeorum",
+        "characterPhraseNumber": 4,
+        "globalPhraseNumber": 141
+    },
+    {
+        "phrase": "Respondit Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "Jesus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 103,
+        "globalPhraseNumber": 142
+    },
+    {
+        "phrase": "A temetipso hoc dicis",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "A",
+            "2": "temetipso",
+            "3": "hoc",
+            "4": "dicis"
+        },
+        "firstWord": "A",
+        "lastWord": "dicis",
+        "characterPhraseNumber": 25,
+        "globalPhraseNumber": 143
+    },
+    {
+        "phrase": "an alii dixerunt tibi de me",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "an",
+            "2": "alii",
+            "3": "dixerunt",
+            "4": "tibi",
+            "5": "de",
+            "6": "me"
+        },
+        "firstWord": "an",
+        "lastWord": "me",
+        "characterPhraseNumber": 26,
+        "globalPhraseNumber": 144
+    },
+    {
+        "phrase": "Respondit Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "Pilatus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 104,
+        "globalPhraseNumber": 145
+    },
+    {
+        "phrase": "Numquid ego Judaeus sum",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Numquid",
+            "2": "ego",
+            "3": "Judaeus",
+            "4": "sum"
+        },
+        "firstWord": "Numquid",
+        "lastWord": "sum",
+        "characterPhraseNumber": 5,
+        "globalPhraseNumber": 146
+    },
+    {
+        "phrase": "Gens tua",
+        "punctuation": ",",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Gens",
+            "2": "tua"
+        },
+        "firstWord": "Gens",
+        "lastWord": "tua",
+        "characterPhraseNumber": 6,
+        "globalPhraseNumber": 147
+    },
+    {
+        "phrase": "et pontifices tradiderunt te mihi",
+        "punctuation": ":",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "pontifices",
+            "3": "tradiderunt",
+            "4": "te",
+            "5": "mihi"
+        },
+        "firstWord": "et",
+        "lastWord": "mihi",
+        "characterPhraseNumber": 7,
+        "globalPhraseNumber": 148
+    },
+    {
+        "phrase": "quid fecisti",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "quid",
+            "2": "fecisti"
+        },
+        "firstWord": "quid",
+        "lastWord": "fecisti",
+        "characterPhraseNumber": 8,
+        "globalPhraseNumber": 149
+    },
+    {
+        "phrase": "Respondit Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "Jesus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 105,
+        "globalPhraseNumber": 150
+    },
+    {
+        "phrase": "Regnum meum non est de hoc mundo",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Regnum",
+            "2": "meum",
+            "3": "non",
+            "4": "est",
+            "5": "de",
+            "6": "hoc",
+            "7": "mundo"
+        },
+        "firstWord": "Regnum",
+        "lastWord": "mundo",
+        "characterPhraseNumber": 27,
+        "globalPhraseNumber": 151
+    },
+    {
+        "phrase": "Si ex hoc mundo esset regnum meum",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Si",
+            "2": "ex",
+            "3": "hoc",
+            "4": "mundo",
+            "5": "esset",
+            "6": "regnum",
+            "7": "meum"
+        },
+        "firstWord": "Si",
+        "lastWord": "meum",
+        "characterPhraseNumber": 28,
+        "globalPhraseNumber": 152
+    },
+    {
+        "phrase": "ministri mei utique decertarent ut non traderer Judaeis",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "ministri",
+            "2": "mei",
+            "3": "utique",
+            "4": "decertarent",
+            "5": "ut",
+            "6": "non",
+            "7": "traderer",
+            "8": "Judaeis"
+        },
+        "firstWord": "ministri",
+        "lastWord": "Judaeis",
+        "characterPhraseNumber": 29,
+        "globalPhraseNumber": 153
+    },
+    {
+        "phrase": "nunc autem regnum meum non est hinc",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "nunc",
+            "2": "autem",
+            "3": "regnum",
+            "4": "meum",
+            "5": "non",
+            "6": "est",
+            "7": "hinc"
+        },
+        "firstWord": "nunc",
+        "lastWord": "hinc",
+        "characterPhraseNumber": 30,
+        "globalPhraseNumber": 154
+    },
+    {
+        "phrase": "Dixit itaque ei Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dixit",
+            "2": "itaque",
+            "3": "ei",
+            "4": "Pilatus"
+        },
+        "firstWord": "Dixit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 106,
+        "globalPhraseNumber": 155
+    },
+    {
+        "phrase": "Ergo rex es tu",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Ergo",
+            "2": "rex",
+            "3": "es",
+            "4": "tu"
+        },
+        "firstWord": "Ergo",
+        "lastWord": "tu",
+        "characterPhraseNumber": 9,
+        "globalPhraseNumber": 156
+    },
+    {
+        "phrase": "Respondit Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "Jesus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 107,
+        "globalPhraseNumber": 157
+    },
+    {
+        "phrase": "Tu dicis quia rex sum ego",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Tu",
+            "2": "dicis",
+            "3": "quia",
+            "4": "rex",
+            "5": "sum",
+            "6": "ego"
+        },
+        "firstWord": "Tu",
+        "lastWord": "ego",
+        "characterPhraseNumber": 31,
+        "globalPhraseNumber": 158
+    },
+    {
+        "phrase": "Ego in hoc natus sum",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Ego",
+            "2": "in",
+            "3": "hoc",
+            "4": "natus",
+            "5": "sum"
+        },
+        "firstWord": "Ego",
+        "lastWord": "sum",
+        "characterPhraseNumber": 32,
+        "globalPhraseNumber": 159
+    },
+    {
+        "phrase": "et ad hoc veni in mundum",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "ad",
+            "3": "hoc",
+            "4": "veni",
+            "5": "in",
+            "6": "mundum"
+        },
+        "firstWord": "et",
+        "lastWord": "mundum",
+        "characterPhraseNumber": 33,
+        "globalPhraseNumber": 160
+    },
+    {
+        "phrase": "ut testimonium perhibeam veritati",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "ut",
+            "2": "testimonium",
+            "3": "perhibeam",
+            "4": "veritati"
+        },
+        "firstWord": "ut",
+        "lastWord": "veritati",
+        "characterPhraseNumber": 34,
+        "globalPhraseNumber": 161
+    },
+    {
+        "phrase": "omnis",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "omnis"
+        },
+        "firstWord": "omnis",
+        "lastWord": "omnis",
+        "characterPhraseNumber": 35,
+        "globalPhraseNumber": 162
+    },
+    {
+        "phrase": "qui est ex veritate",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "qui",
+            "2": "est",
+            "3": "ex",
+            "4": "veritate"
+        },
+        "firstWord": "qui",
+        "lastWord": "veritate",
+        "characterPhraseNumber": 36,
+        "globalPhraseNumber": 163
+    },
+    {
+        "phrase": "audit vocem meam",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "audit",
+            "2": "vocem",
+            "3": "meam"
+        },
+        "firstWord": "audit",
+        "lastWord": "meam",
+        "characterPhraseNumber": 37,
+        "globalPhraseNumber": 164
+    },
+    {
+        "phrase": "Dicit ei Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicit",
+            "2": "ei",
+            "3": "Pilatus"
+        },
+        "firstWord": "Dicit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 108,
+        "globalPhraseNumber": 165
+    },
+    {
+        "phrase": "Quid est veritas",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Quid",
+            "2": "est",
+            "3": "veritas"
+        },
+        "firstWord": "Quid",
+        "lastWord": "veritas",
+        "characterPhraseNumber": 10,
+        "globalPhraseNumber": 166
+    },
+    {
+        "phrase": "Et cum hoc dixisset",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "cum",
+            "3": "hoc",
+            "4": "dixisset"
+        },
+        "firstWord": "Et",
+        "lastWord": "dixisset",
+        "characterPhraseNumber": 109,
+        "globalPhraseNumber": 167
+    },
+    {
+        "phrase": "iterum exivit ad Judaeos",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "iterum",
+            "2": "exivit",
+            "3": "ad",
+            "4": "Judaeos"
+        },
+        "firstWord": "iterum",
+        "lastWord": "Judaeos",
+        "characterPhraseNumber": 110,
+        "globalPhraseNumber": 168
+    },
+    {
+        "phrase": "et dicit eis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dicit",
+            "3": "eis"
+        },
+        "firstWord": "et",
+        "lastWord": "eis",
+        "characterPhraseNumber": 111,
+        "globalPhraseNumber": 169
+    },
+    {
+        "phrase": "Ego nullam invenio in eo causam",
+        "punctuation": ".",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Ego",
+            "2": "nullam",
+            "3": "invenio",
+            "4": "in",
+            "5": "eo",
+            "6": "causam"
+        },
+        "firstWord": "Ego",
+        "lastWord": "causam",
+        "characterPhraseNumber": 11,
+        "globalPhraseNumber": 170
+    },
+    {
+        "phrase": "Est autem consuetudo vobis ut unum dimittam vobis in Pascha",
+        "punctuation": ":",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Est",
+            "2": "autem",
+            "3": "consuetudo",
+            "4": "vobis",
+            "5": "ut",
+            "6": "unum",
+            "7": "dimittam",
+            "8": "vobis",
+            "9": "in",
+            "10": "Pascha"
+        },
+        "firstWord": "Est",
+        "lastWord": "Pascha",
+        "characterPhraseNumber": 12,
+        "globalPhraseNumber": 171
+    },
+    {
+        "phrase": "vultis ergo dimittam vobis regem Judaeorum",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "vultis",
+            "2": "ergo",
+            "3": "dimittam",
+            "4": "vobis",
+            "5": "regem",
+            "6": "Judaeorum"
+        },
+        "firstWord": "vultis",
+        "lastWord": "Judaeorum",
+        "characterPhraseNumber": 13,
+        "globalPhraseNumber": 172
+    },
+    {
+        "phrase": "Clamaverunt ergo rursum omnes",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Clamaverunt",
+            "2": "ergo",
+            "3": "rursum",
+            "4": "omnes"
+        },
+        "firstWord": "Clamaverunt",
+        "lastWord": "omnes",
+        "characterPhraseNumber": 112,
+        "globalPhraseNumber": 173
+    },
+    {
+        "phrase": "dicentes",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "dicentes"
+        },
+        "firstWord": "dicentes",
+        "lastWord": "dicentes",
+        "characterPhraseNumber": 113,
+        "globalPhraseNumber": 174
+    },
+    {
+        "phrase": "Non hunc",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Non",
+            "2": "hunc"
+        },
+        "firstWord": "Non",
+        "lastWord": "hunc",
+        "characterPhraseNumber": 10,
+        "globalPhraseNumber": 175
+    },
+    {
+        "phrase": "sed Barabbam",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "sed",
+            "2": "Barabbam"
+        },
+        "firstWord": "sed",
+        "lastWord": "Barabbam",
+        "characterPhraseNumber": 11,
+        "globalPhraseNumber": 176
+    },
+    {
+        "phrase": "Erat autem Barabbas latro",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "Barabbas",
+            "4": "latro"
+        },
+        "firstWord": "Erat",
+        "lastWord": "latro",
+        "characterPhraseNumber": 114,
+        "globalPhraseNumber": 177
+    },
+    {
+        "phrase": "Tunc ergo apprehendit Pilatus Jesum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Tunc",
+            "2": "ergo",
+            "3": "apprehendit",
+            "4": "Pilatus",
+            "5": "Jesum"
+        },
+        "firstWord": "Tunc",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 115,
+        "globalPhraseNumber": 178
+    },
+    {
+        "phrase": "et flagellavit",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "flagellavit"
+        },
+        "firstWord": "et",
+        "lastWord": "flagellavit",
+        "characterPhraseNumber": 116,
+        "globalPhraseNumber": 179
+    },
+    {
+        "phrase": "Et milites plectentes coronam de spinis",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "milites",
+            "3": "plectentes",
+            "4": "coronam",
+            "5": "de",
+            "6": "spinis"
+        },
+        "firstWord": "Et",
+        "lastWord": "spinis",
+        "characterPhraseNumber": 117,
+        "globalPhraseNumber": 180
+    },
+    {
+        "phrase": "imposuerunt capiti ejus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "imposuerunt",
+            "2": "capiti",
+            "3": "ejus"
+        },
+        "firstWord": "imposuerunt",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 118,
+        "globalPhraseNumber": 181
+    },
+    {
+        "phrase": "et veste purpurea circumdederunt eum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "veste",
+            "3": "purpurea",
+            "4": "circumdederunt",
+            "5": "eum"
+        },
+        "firstWord": "et",
+        "lastWord": "eum",
+        "characterPhraseNumber": 119,
+        "globalPhraseNumber": 182
+    },
+    {
+        "phrase": "Et veniebant ad eum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "veniebant",
+            "3": "ad",
+            "4": "eum"
+        },
+        "firstWord": "Et",
+        "lastWord": "eum",
+        "characterPhraseNumber": 120,
+        "globalPhraseNumber": 183
+    },
+    {
+        "phrase": "et dicebant",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dicebant"
+        },
+        "firstWord": "et",
+        "lastWord": "dicebant",
+        "characterPhraseNumber": 121,
+        "globalPhraseNumber": 184
+    },
+    {
+        "phrase": "Ave rex Judaeorum",
+        "punctuation": ":",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Ave",
+            "2": "rex",
+            "3": "Judaeorum"
+        },
+        "firstWord": "Ave",
+        "lastWord": "Judaeorum",
+        "characterPhraseNumber": 12,
+        "globalPhraseNumber": 185
+    },
+    {
+        "phrase": "Et dabant ei alapas",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "dabant",
+            "3": "ei",
+            "4": "alapas"
+        },
+        "firstWord": "Et",
+        "lastWord": "alapas",
+        "characterPhraseNumber": 122,
+        "globalPhraseNumber": 186
+    },
+    {
+        "phrase": "Exivit ergo iterum Pilatus foras",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Exivit",
+            "2": "ergo",
+            "3": "iterum",
+            "4": "Pilatus",
+            "5": "foras"
+        },
+        "firstWord": "Exivit",
+        "lastWord": "foras",
+        "characterPhraseNumber": 123,
+        "globalPhraseNumber": 187
+    },
+    {
+        "phrase": "et dicit eis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dicit",
+            "3": "eis"
+        },
+        "firstWord": "et",
+        "lastWord": "eis",
+        "characterPhraseNumber": 124,
+        "globalPhraseNumber": 188
+    },
+    {
+        "phrase": "Ecce adduco vobis eum foras",
+        "punctuation": ",",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Ecce",
+            "2": "adduco",
+            "3": "vobis",
+            "4": "eum",
+            "5": "foras"
+        },
+        "firstWord": "Ecce",
+        "lastWord": "foras",
+        "characterPhraseNumber": 14,
+        "globalPhraseNumber": 189
+    },
+    {
+        "phrase": "ut cognoscatis quia nullam invenio in eo causam",
+        "punctuation": ".",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "ut",
+            "2": "cognoscatis",
+            "3": "quia",
+            "4": "nullam",
+            "5": "invenio",
+            "6": "in",
+            "7": "eo",
+            "8": "causam"
+        },
+        "firstWord": "ut",
+        "lastWord": "causam",
+        "characterPhraseNumber": 15,
+        "globalPhraseNumber": 190
+    },
+    {
+        "phrase": "Exivit ergo Jesus portans coronam spineam",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Exivit",
+            "2": "ergo",
+            "3": "Jesus",
+            "4": "portans",
+            "5": "coronam",
+            "6": "spineam"
+        },
+        "firstWord": "Exivit",
+        "lastWord": "spineam",
+        "characterPhraseNumber": 125,
+        "globalPhraseNumber": 191
+    },
+    {
+        "phrase": "et purpureum vestimentum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "purpureum",
+            "3": "vestimentum"
+        },
+        "firstWord": "et",
+        "lastWord": "vestimentum",
+        "characterPhraseNumber": 126,
+        "globalPhraseNumber": 192
+    },
+    {
+        "phrase": "Et dicit eis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "dicit",
+            "3": "eis"
+        },
+        "firstWord": "Et",
+        "lastWord": "eis",
+        "characterPhraseNumber": 127,
+        "globalPhraseNumber": 193
+    },
+    {
+        "phrase": "Ecce homo",
+        "punctuation": ".",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Ecce",
+            "2": "homo"
+        },
+        "firstWord": "Ecce",
+        "lastWord": "homo",
+        "characterPhraseNumber": 16,
+        "globalPhraseNumber": 194
+    },
+    {
+        "phrase": "Cum ergo vidissent eum Pontifices",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Cum",
+            "2": "ergo",
+            "3": "vidissent",
+            "4": "eum",
+            "5": "Pontifices"
+        },
+        "firstWord": "Cum",
+        "lastWord": "Pontifices",
+        "characterPhraseNumber": 128,
+        "globalPhraseNumber": 195
+    },
+    {
+        "phrase": "et ministri",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "ministri"
+        },
+        "firstWord": "et",
+        "lastWord": "ministri",
+        "characterPhraseNumber": 129,
+        "globalPhraseNumber": 196
+    },
+    {
+        "phrase": "clamabant",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "clamabant"
+        },
+        "firstWord": "clamabant",
+        "lastWord": "clamabant",
+        "characterPhraseNumber": 130,
+        "globalPhraseNumber": 197
+    },
+    {
+        "phrase": "dicentes",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "dicentes"
+        },
+        "firstWord": "dicentes",
+        "lastWord": "dicentes",
+        "characterPhraseNumber": 131,
+        "globalPhraseNumber": 198
+    },
+    {
+        "phrase": "Crucifige",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Crucifige"
+        },
+        "firstWord": "Crucifige",
+        "lastWord": "Crucifige",
+        "characterPhraseNumber": 13,
+        "globalPhraseNumber": 199
+    },
+    {
+        "phrase": "crucifige eum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "crucifige",
+            "2": "eum"
+        },
+        "firstWord": "crucifige",
+        "lastWord": "eum",
+        "characterPhraseNumber": 14,
+        "globalPhraseNumber": 200
+    },
+    {
+        "phrase": "Dicit eis Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicit",
+            "2": "eis",
+            "3": "Pilatus"
+        },
+        "firstWord": "Dicit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 132,
+        "globalPhraseNumber": 201
+    },
+    {
+        "phrase": "Accipite eum vos",
+        "punctuation": ",",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Accipite",
+            "2": "eum",
+            "3": "vos"
+        },
+        "firstWord": "Accipite",
+        "lastWord": "vos",
+        "characterPhraseNumber": 17,
+        "globalPhraseNumber": 202
+    },
+    {
+        "phrase": "et crucifigite",
+        "punctuation": ":",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "crucifigite"
+        },
+        "firstWord": "et",
+        "lastWord": "crucifigite",
+        "characterPhraseNumber": 18,
+        "globalPhraseNumber": 203
+    },
+    {
+        "phrase": "ego enim non invenio in eo causam",
+        "punctuation": ".",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "ego",
+            "2": "enim",
+            "3": "non",
+            "4": "invenio",
+            "5": "in",
+            "6": "eo",
+            "7": "causam"
+        },
+        "firstWord": "ego",
+        "lastWord": "causam",
+        "characterPhraseNumber": 19,
+        "globalPhraseNumber": 204
+    },
+    {
+        "phrase": "Responderunt ei Judaei",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Responderunt",
+            "2": "ei",
+            "3": "Judaei"
+        },
+        "firstWord": "Responderunt",
+        "lastWord": "Judaei",
+        "characterPhraseNumber": 133,
+        "globalPhraseNumber": 205
+    },
+    {
+        "phrase": "Nos legem habemus",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Nos",
+            "2": "legem",
+            "3": "habemus"
+        },
+        "firstWord": "Nos",
+        "lastWord": "habemus",
+        "characterPhraseNumber": 15,
+        "globalPhraseNumber": 206
+    },
+    {
+        "phrase": "et secundum legem debet mori",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "secundum",
+            "3": "legem",
+            "4": "debet",
+            "5": "mori"
+        },
+        "firstWord": "et",
+        "lastWord": "mori",
+        "characterPhraseNumber": 16,
+        "globalPhraseNumber": 207
+    },
+    {
+        "phrase": "quia Filium Dei se fecit",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "quia",
+            "2": "Filium",
+            "3": "Dei",
+            "4": "se",
+            "5": "fecit"
+        },
+        "firstWord": "quia",
+        "lastWord": "fecit",
+        "characterPhraseNumber": 17,
+        "globalPhraseNumber": 208
+    },
+    {
+        "phrase": "Cum ergo audisset Pilatus hunc sermonem",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Cum",
+            "2": "ergo",
+            "3": "audisset",
+            "4": "Pilatus",
+            "5": "hunc",
+            "6": "sermonem"
+        },
+        "firstWord": "Cum",
+        "lastWord": "sermonem",
+        "characterPhraseNumber": 134,
+        "globalPhraseNumber": 209
+    },
+    {
+        "phrase": "magis timuit",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "magis",
+            "2": "timuit"
+        },
+        "firstWord": "magis",
+        "lastWord": "timuit",
+        "characterPhraseNumber": 135,
+        "globalPhraseNumber": 210
+    },
+    {
+        "phrase": "Et ingressus est praetorium iterum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "ingressus",
+            "3": "est",
+            "4": "praetorium",
+            "5": "iterum"
+        },
+        "firstWord": "Et",
+        "lastWord": "iterum",
+        "characterPhraseNumber": 136,
+        "globalPhraseNumber": 211
+    },
+    {
+        "phrase": "et dixit ad Jesum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "dixit",
+            "3": "ad",
+            "4": "Jesum"
+        },
+        "firstWord": "et",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 137,
+        "globalPhraseNumber": 212
+    },
+    {
+        "phrase": "Unde es tu",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Unde",
+            "2": "es",
+            "3": "tu"
+        },
+        "firstWord": "Unde",
+        "lastWord": "tu",
+        "characterPhraseNumber": 20,
+        "globalPhraseNumber": 213
+    },
+    {
+        "phrase": "Jesus autem responsum non dedit ei",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Jesus",
+            "2": "autem",
+            "3": "responsum",
+            "4": "non",
+            "5": "dedit",
+            "6": "ei"
+        },
+        "firstWord": "Jesus",
+        "lastWord": "ei",
+        "characterPhraseNumber": 138,
+        "globalPhraseNumber": 214
+    },
+    {
+        "phrase": "Dicit ergo ei Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicit",
+            "2": "ergo",
+            "3": "ei",
+            "4": "Pilatus"
+        },
+        "firstWord": "Dicit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 139,
+        "globalPhraseNumber": 215
+    },
+    {
+        "phrase": "Mihi non loqueris",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Mihi",
+            "2": "non",
+            "3": "loqueris"
+        },
+        "firstWord": "Mihi",
+        "lastWord": "loqueris",
+        "characterPhraseNumber": 21,
+        "globalPhraseNumber": 216
+    },
+    {
+        "phrase": "Nescis quia potestatem habeo crucifigere te",
+        "punctuation": ",",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Nescis",
+            "2": "quia",
+            "3": "potestatem",
+            "4": "habeo",
+            "5": "crucifigere",
+            "6": "te"
+        },
+        "firstWord": "Nescis",
+        "lastWord": "te",
+        "characterPhraseNumber": 22,
+        "globalPhraseNumber": 217
+    },
+    {
+        "phrase": "et potestatem habeo dimittere te",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "et",
+            "2": "potestatem",
+            "3": "habeo",
+            "4": "dimittere",
+            "5": "te"
+        },
+        "firstWord": "et",
+        "lastWord": "te",
+        "characterPhraseNumber": 23,
+        "globalPhraseNumber": 218
+    },
+    {
+        "phrase": "Respondit Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "Jesus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 140,
+        "globalPhraseNumber": 219
+    },
+    {
+        "phrase": "Non haberes potestatem adversum me ullam",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Non",
+            "2": "haberes",
+            "3": "potestatem",
+            "4": "adversum",
+            "5": "me",
+            "6": "ullam"
+        },
+        "firstWord": "Non",
+        "lastWord": "ullam",
+        "characterPhraseNumber": 38,
+        "globalPhraseNumber": 220
+    },
+    {
+        "phrase": "nisi tibi datum esset desuper",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "nisi",
+            "2": "tibi",
+            "3": "datum",
+            "4": "esset",
+            "5": "desuper"
+        },
+        "firstWord": "nisi",
+        "lastWord": "desuper",
+        "characterPhraseNumber": 39,
+        "globalPhraseNumber": 221
+    },
+    {
+        "phrase": "Propterea",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Propterea"
+        },
+        "firstWord": "Propterea",
+        "lastWord": "Propterea",
+        "characterPhraseNumber": 40,
+        "globalPhraseNumber": 222
+    },
+    {
+        "phrase": "qui me tradidit tibi",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "qui",
+            "2": "me",
+            "3": "tradidit",
+            "4": "tibi"
+        },
+        "firstWord": "qui",
+        "lastWord": "tibi",
+        "characterPhraseNumber": 41,
+        "globalPhraseNumber": 223
+    },
+    {
+        "phrase": "majus peccatum habet",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "majus",
+            "2": "peccatum",
+            "3": "habet"
+        },
+        "firstWord": "majus",
+        "lastWord": "habet",
+        "characterPhraseNumber": 42,
+        "globalPhraseNumber": 224
+    },
+    {
+        "phrase": "Et exinde quaerebat Pilatus dimittere eum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "exinde",
+            "3": "quaerebat",
+            "4": "Pilatus",
+            "5": "dimittere",
+            "6": "eum"
+        },
+        "firstWord": "Et",
+        "lastWord": "eum",
+        "characterPhraseNumber": 141,
+        "globalPhraseNumber": 225
+    },
+    {
+        "phrase": "Judaei autem clamabant dicentes",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Judaei",
+            "2": "autem",
+            "3": "clamabant",
+            "4": "dicentes"
+        },
+        "firstWord": "Judaei",
+        "lastWord": "dicentes",
+        "characterPhraseNumber": 142,
+        "globalPhraseNumber": 226
+    },
+    {
+        "phrase": "Si hunc dimittis",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Si",
+            "2": "hunc",
+            "3": "dimittis"
+        },
+        "firstWord": "Si",
+        "lastWord": "dimittis",
+        "characterPhraseNumber": 18,
+        "globalPhraseNumber": 227
+    },
+    {
+        "phrase": "non es amicus Caesaris",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "non",
+            "2": "es",
+            "3": "amicus",
+            "4": "Caesaris"
+        },
+        "firstWord": "non",
+        "lastWord": "Caesaris",
+        "characterPhraseNumber": 19,
+        "globalPhraseNumber": 228
+    },
+    {
+        "phrase": "Omnis enim",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Omnis",
+            "2": "enim"
+        },
+        "firstWord": "Omnis",
+        "lastWord": "enim",
+        "characterPhraseNumber": 20,
+        "globalPhraseNumber": 229
+    },
+    {
+        "phrase": "qui se regem facit",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "qui",
+            "2": "se",
+            "3": "regem",
+            "4": "facit"
+        },
+        "firstWord": "qui",
+        "lastWord": "facit",
+        "characterPhraseNumber": 21,
+        "globalPhraseNumber": 230
+    },
+    {
+        "phrase": "contradicit Caesari",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "contradicit",
+            "2": "Caesari"
+        },
+        "firstWord": "contradicit",
+        "lastWord": "Caesari",
+        "characterPhraseNumber": 22,
+        "globalPhraseNumber": 231
+    },
+    {
+        "phrase": "Pilatus autem cum audisset hos sermones",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Pilatus",
+            "2": "autem",
+            "3": "cum",
+            "4": "audisset",
+            "5": "hos",
+            "6": "sermones"
+        },
+        "firstWord": "Pilatus",
+        "lastWord": "sermones",
+        "characterPhraseNumber": 143,
+        "globalPhraseNumber": 232
+    },
+    {
+        "phrase": "adduxit foras Jesum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "adduxit",
+            "2": "foras",
+            "3": "Jesum"
+        },
+        "firstWord": "adduxit",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 144,
+        "globalPhraseNumber": 233
+    },
+    {
+        "phrase": "et sedit pro tribunali",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "sedit",
+            "3": "pro",
+            "4": "tribunali"
+        },
+        "firstWord": "et",
+        "lastWord": "tribunali",
+        "characterPhraseNumber": 145,
+        "globalPhraseNumber": 234
+    },
+    {
+        "phrase": "in loco",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "in",
+            "2": "loco"
+        },
+        "firstWord": "in",
+        "lastWord": "loco",
+        "characterPhraseNumber": 146,
+        "globalPhraseNumber": 235
+    },
+    {
+        "phrase": "qui dicitur Lithostrotos",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "qui",
+            "2": "dicitur",
+            "3": "Lithostrotos"
+        },
+        "firstWord": "qui",
+        "lastWord": "Lithostrotos",
+        "characterPhraseNumber": 147,
+        "globalPhraseNumber": 236
+    },
+    {
+        "phrase": "Hebraice autem Gabbatha",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Hebraice",
+            "2": "autem",
+            "3": "Gabbatha"
+        },
+        "firstWord": "Hebraice",
+        "lastWord": "Gabbatha",
+        "characterPhraseNumber": 148,
+        "globalPhraseNumber": 237
+    },
+    {
+        "phrase": "Erat autem Parasceve Paschae",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "Parasceve",
+            "4": "Paschae"
+        },
+        "firstWord": "Erat",
+        "lastWord": "Paschae",
+        "characterPhraseNumber": 149,
+        "globalPhraseNumber": 238
+    },
+    {
+        "phrase": "hora quasi sexta et dicit Judaeis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "hora",
+            "2": "quasi",
+            "3": "sexta",
+            "4": "et",
+            "5": "dicit",
+            "6": "Judaeis"
+        },
+        "firstWord": "hora",
+        "lastWord": "Judaeis",
+        "characterPhraseNumber": 150,
+        "globalPhraseNumber": 239
+    },
+    {
+        "phrase": "Ecce rex vester",
+        "punctuation": ".",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Ecce",
+            "2": "rex",
+            "3": "vester"
+        },
+        "firstWord": "Ecce",
+        "lastWord": "vester",
+        "characterPhraseNumber": 24,
+        "globalPhraseNumber": 240
+    },
+    {
+        "phrase": "Illi autem clamabant",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Illi",
+            "2": "autem",
+            "3": "clamabant"
+        },
+        "firstWord": "Illi",
+        "lastWord": "clamabant",
+        "characterPhraseNumber": 151,
+        "globalPhraseNumber": 241
+    },
+    {
+        "phrase": "Tolle",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Tolle"
+        },
+        "firstWord": "Tolle",
+        "lastWord": "Tolle",
+        "characterPhraseNumber": 23,
+        "globalPhraseNumber": 242
+    },
+    {
+        "phrase": "tolle",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "tolle"
+        },
+        "firstWord": "tolle",
+        "lastWord": "tolle",
+        "characterPhraseNumber": 24,
+        "globalPhraseNumber": 243
+    },
+    {
+        "phrase": "crucifige eum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "crucifige",
+            "2": "eum"
+        },
+        "firstWord": "crucifige",
+        "lastWord": "eum",
+        "characterPhraseNumber": 25,
+        "globalPhraseNumber": 244
+    },
+    {
+        "phrase": "Dicit eis Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicit",
+            "2": "eis",
+            "3": "Pilatus"
+        },
+        "firstWord": "Dicit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 152,
+        "globalPhraseNumber": 245
+    },
+    {
+        "phrase": "Regem vestrum crucifigam",
+        "punctuation": "?",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Regem",
+            "2": "vestrum",
+            "3": "crucifigam"
+        },
+        "firstWord": "Regem",
+        "lastWord": "crucifigam",
+        "characterPhraseNumber": 25,
+        "globalPhraseNumber": 246
+    },
+    {
+        "phrase": "Responderunt Pontifices",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Responderunt",
+            "2": "Pontifices"
+        },
+        "firstWord": "Responderunt",
+        "lastWord": "Pontifices",
+        "characterPhraseNumber": 153,
+        "globalPhraseNumber": 247
+    },
+    {
+        "phrase": "Non habemus regem",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Non",
+            "2": "habemus",
+            "3": "regem"
+        },
+        "firstWord": "Non",
+        "lastWord": "regem",
+        "characterPhraseNumber": 26,
+        "globalPhraseNumber": 248
+    },
+    {
+        "phrase": "nisi Caesarem",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "nisi",
+            "2": "Caesarem"
+        },
+        "firstWord": "nisi",
+        "lastWord": "Caesarem",
+        "characterPhraseNumber": 27,
+        "globalPhraseNumber": 249
+    },
+    {
+        "phrase": "Tunc ergo tradidit eis illum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Tunc",
+            "2": "ergo",
+            "3": "tradidit",
+            "4": "eis",
+            "5": "illum"
+        },
+        "firstWord": "Tunc",
+        "lastWord": "illum",
+        "characterPhraseNumber": 154,
+        "globalPhraseNumber": 250
+    },
+    {
+        "phrase": "ut crucifigeretur",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "ut",
+            "2": "crucifigeretur"
+        },
+        "firstWord": "ut",
+        "lastWord": "crucifigeretur",
+        "characterPhraseNumber": 155,
+        "globalPhraseNumber": 251
+    },
+    {
+        "phrase": "Susceperunt autem Jesum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Susceperunt",
+            "2": "autem",
+            "3": "Jesum"
+        },
+        "firstWord": "Susceperunt",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 156,
+        "globalPhraseNumber": 252
+    },
+    {
+        "phrase": "et eduxerunt",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "eduxerunt"
+        },
+        "firstWord": "et",
+        "lastWord": "eduxerunt",
+        "characterPhraseNumber": 157,
+        "globalPhraseNumber": 253
+    },
+    {
+        "phrase": "Et bajulans sibi crucem exivit in eum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "bajulans",
+            "3": "sibi",
+            "4": "crucem",
+            "5": "exivit",
+            "6": "in",
+            "7": "eum"
+        },
+        "firstWord": "Et",
+        "lastWord": "eum",
+        "characterPhraseNumber": 158,
+        "globalPhraseNumber": 254
+    },
+    {
+        "phrase": "qui dicitur Calvariae",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "qui",
+            "2": "dicitur",
+            "3": "Calvariae"
+        },
+        "firstWord": "qui",
+        "lastWord": "Calvariae",
+        "characterPhraseNumber": 159,
+        "globalPhraseNumber": 255
+    },
+    {
+        "phrase": "locum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "locum"
+        },
+        "firstWord": "locum",
+        "lastWord": "locum",
+        "characterPhraseNumber": 160,
+        "globalPhraseNumber": 256
+    },
+    {
+        "phrase": "Hebraice autem Golgotha",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Hebraice",
+            "2": "autem",
+            "3": "Golgotha"
+        },
+        "firstWord": "Hebraice",
+        "lastWord": "Golgotha",
+        "characterPhraseNumber": 161,
+        "globalPhraseNumber": 257
+    },
+    {
+        "phrase": "ubi crucifixerunt eum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "ubi",
+            "2": "crucifixerunt",
+            "3": "eum"
+        },
+        "firstWord": "ubi",
+        "lastWord": "eum",
+        "characterPhraseNumber": 162,
+        "globalPhraseNumber": 258
+    },
+    {
+        "phrase": "et cum eo alios duos hinc",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "cum",
+            "3": "eo",
+            "4": "alios",
+            "5": "duos",
+            "6": "hinc"
+        },
+        "firstWord": "et",
+        "lastWord": "hinc",
+        "characterPhraseNumber": 163,
+        "globalPhraseNumber": 259
+    },
+    {
+        "phrase": "et hinc medium autem Jesum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "hinc",
+            "3": "medium",
+            "4": "autem",
+            "5": "Jesum"
+        },
+        "firstWord": "et",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 164,
+        "globalPhraseNumber": 260
+    },
+    {
+        "phrase": "Scripsit autem et titulum Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Scripsit",
+            "2": "autem",
+            "3": "et",
+            "4": "titulum",
+            "5": "Pilatus"
+        },
+        "firstWord": "Scripsit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 165,
+        "globalPhraseNumber": 261
+    },
+    {
+        "phrase": "et posuit super crucem",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "posuit",
+            "3": "super",
+            "4": "crucem"
+        },
+        "firstWord": "et",
+        "lastWord": "crucem",
+        "characterPhraseNumber": 166,
+        "globalPhraseNumber": 262
+    },
+    {
+        "phrase": "Erat autem scriptum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "scriptum"
+        },
+        "firstWord": "Erat",
+        "lastWord": "scriptum",
+        "characterPhraseNumber": 167,
+        "globalPhraseNumber": 263
+    },
+    {
+        "phrase": "Jesus Nazarenus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Jesus",
+            "2": "Nazarenus"
+        },
+        "firstWord": "Jesus",
+        "lastWord": "Nazarenus",
+        "characterPhraseNumber": 168,
+        "globalPhraseNumber": 264
+    },
+    {
+        "phrase": "Rex Judaeorum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Rex",
+            "2": "Judaeorum"
+        },
+        "firstWord": "Rex",
+        "lastWord": "Judaeorum",
+        "characterPhraseNumber": 169,
+        "globalPhraseNumber": 265
+    },
+    {
+        "phrase": "Hunc ergo titulum multi Judaeorum legerunt",
+        "punctuation": ";",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Hunc",
+            "2": "ergo",
+            "3": "titulum",
+            "4": "multi",
+            "5": "Judaeorum",
+            "6": "legerunt"
+        },
+        "firstWord": "Hunc",
+        "lastWord": "legerunt",
+        "characterPhraseNumber": 170,
+        "globalPhraseNumber": 266
+    },
+    {
+        "phrase": "quia prope civitatem erat locus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "quia",
+            "2": "prope",
+            "3": "civitatem",
+            "4": "erat",
+            "5": "locus"
+        },
+        "firstWord": "quia",
+        "lastWord": "locus",
+        "characterPhraseNumber": 171,
+        "globalPhraseNumber": 267
+    },
+    {
+        "phrase": "ubi crucifixus est Jesus",
+        "punctuation": ";",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "ubi",
+            "2": "crucifixus",
+            "3": "est",
+            "4": "Jesus"
+        },
+        "firstWord": "ubi",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 172,
+        "globalPhraseNumber": 268
+    },
+    {
+        "phrase": "et erat scriptum Hebraice",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "erat",
+            "3": "scriptum",
+            "4": "Hebraice"
+        },
+        "firstWord": "et",
+        "lastWord": "Hebraice",
+        "characterPhraseNumber": 173,
+        "globalPhraseNumber": 269
+    },
+    {
+        "phrase": "Graece",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Graece"
+        },
+        "firstWord": "Graece",
+        "lastWord": "Graece",
+        "characterPhraseNumber": 174,
+        "globalPhraseNumber": 270
+    },
+    {
+        "phrase": "et Latine",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "Latine"
+        },
+        "firstWord": "et",
+        "lastWord": "Latine",
+        "characterPhraseNumber": 175,
+        "globalPhraseNumber": 271
+    },
+    {
+        "phrase": "Dicebant ergo Pilato pontifices Judaeorum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dicebant",
+            "2": "ergo",
+            "3": "Pilato",
+            "4": "pontifices",
+            "5": "Judaeorum"
+        },
+        "firstWord": "Dicebant",
+        "lastWord": "Judaeorum",
+        "characterPhraseNumber": 176,
+        "globalPhraseNumber": 272
+    },
+    {
+        "phrase": "Noli scribere",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Noli",
+            "2": "scribere"
+        },
+        "firstWord": "Noli",
+        "lastWord": "scribere",
+        "characterPhraseNumber": 28,
+        "globalPhraseNumber": 273
+    },
+    {
+        "phrase": "Rex Judaeorum",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Rex",
+            "2": "Judaeorum"
+        },
+        "firstWord": "Rex",
+        "lastWord": "Judaeorum",
+        "characterPhraseNumber": 29,
+        "globalPhraseNumber": 274
+    },
+    {
+        "phrase": "sed quia ipse dixit",
+        "punctuation": ":",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "sed",
+            "2": "quia",
+            "3": "ipse",
+            "4": "dixit"
+        },
+        "firstWord": "sed",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 30,
+        "globalPhraseNumber": 275
+    },
+    {
+        "phrase": "Rex sum Judaeorum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Rex",
+            "2": "sum",
+            "3": "Judaeorum"
+        },
+        "firstWord": "Rex",
+        "lastWord": "Judaeorum",
+        "characterPhraseNumber": 31,
+        "globalPhraseNumber": 276
+    },
+    {
+        "phrase": "Respondit Pilatus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Respondit",
+            "2": "Pilatus"
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Pilatus",
+        "characterPhraseNumber": 177,
+        "globalPhraseNumber": 277
+    },
+    {
+        "phrase": "Quod scripsi",
+        "punctuation": ",",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "Quod",
+            "2": "scripsi"
+        },
+        "firstWord": "Quod",
+        "lastWord": "scripsi",
+        "characterPhraseNumber": 26,
+        "globalPhraseNumber": 278
+    },
+    {
+        "phrase": "scripsi",
+        "punctuation": ".",
+        "character": "PILATUS",
+        "wordOrder": {
+            "1": "scripsi"
+        },
+        "firstWord": "scripsi",
+        "lastWord": "scripsi",
+        "characterPhraseNumber": 27,
+        "globalPhraseNumber": 279
+    },
+    {
+        "phrase": "Milites ergo cum crucifixissent eum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Milites",
+            "2": "ergo",
+            "3": "cum",
+            "4": "crucifixissent",
+            "5": "eum"
+        },
+        "firstWord": "Milites",
+        "lastWord": "eum",
+        "characterPhraseNumber": 178,
+        "globalPhraseNumber": 280
+    },
+    {
+        "phrase": "acceperunt vestimenta ejus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "acceperunt",
+            "2": "vestimenta",
+            "3": "ejus"
+        },
+        "firstWord": "acceperunt",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 179,
+        "globalPhraseNumber": 281
+    },
+    {
+        "phrase": "et fecerunt quattuor partes",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "fecerunt",
+            "3": "quattuor",
+            "4": "partes"
+        },
+        "firstWord": "et",
+        "lastWord": "partes",
+        "characterPhraseNumber": 180,
+        "globalPhraseNumber": 282
+    },
+    {
+        "phrase": "unicuique militi partem",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "unicuique",
+            "2": "militi",
+            "3": "partem"
+        },
+        "firstWord": "unicuique",
+        "lastWord": "partem",
+        "characterPhraseNumber": 181,
+        "globalPhraseNumber": 283
+    },
+    {
+        "phrase": "et tunicam",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "tunicam"
+        },
+        "firstWord": "et",
+        "lastWord": "tunicam",
+        "characterPhraseNumber": 182,
+        "globalPhraseNumber": 284
+    },
+    {
+        "phrase": "Erat autem tunica inconsutilis",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Erat",
+            "2": "autem",
+            "3": "tunica",
+            "4": "inconsutilis"
+        },
+        "firstWord": "Erat",
+        "lastWord": "inconsutilis",
+        "characterPhraseNumber": 183,
+        "globalPhraseNumber": 285
+    },
+    {
+        "phrase": "desuper contexta per totum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "desuper",
+            "2": "contexta",
+            "3": "per",
+            "4": "totum"
+        },
+        "firstWord": "desuper",
+        "lastWord": "totum",
+        "characterPhraseNumber": 184,
+        "globalPhraseNumber": 286
+    },
+    {
+        "phrase": "Dixerunt ergo ad invicem",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Dixerunt",
+            "2": "ergo",
+            "3": "ad",
+            "4": "invicem"
+        },
+        "firstWord": "Dixerunt",
+        "lastWord": "invicem",
+        "characterPhraseNumber": 185,
+        "globalPhraseNumber": 287
+    },
+    {
+        "phrase": "Non scindamus eam",
+        "punctuation": ",",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "Non",
+            "2": "scindamus",
+            "3": "eam"
+        },
+        "firstWord": "Non",
+        "lastWord": "eam",
+        "characterPhraseNumber": 32,
+        "globalPhraseNumber": 288
+    },
+    {
+        "phrase": "sed sortiamur de illa cujus sit",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": "sed",
+            "2": "sortiamur",
+            "3": "de",
+            "4": "illa",
+            "5": "cujus",
+            "6": "sit"
+        },
+        "firstWord": "sed",
+        "lastWord": "sit",
+        "characterPhraseNumber": 33,
+        "globalPhraseNumber": 289
+    },
+    {
+        "phrase": "Ut Scriptura impleretur",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Ut",
+            "2": "Scriptura",
+            "3": "impleretur"
+        },
+        "firstWord": "Ut",
+        "lastWord": "impleretur",
+        "characterPhraseNumber": 186,
+        "globalPhraseNumber": 290
+    },
+    {
+        "phrase": "dicens",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "dicens"
+        },
+        "firstWord": "dicens",
+        "lastWord": "dicens",
+        "characterPhraseNumber": 187,
+        "globalPhraseNumber": 291
+    },
+    {
+        "phrase": "Partiti sunt vestimenta mea sibi",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Partiti",
+            "2": "sunt",
+            "3": "vestimenta",
+            "4": "mea",
+            "5": "sibi"
+        },
+        "firstWord": "Partiti",
+        "lastWord": "sibi",
+        "characterPhraseNumber": 188,
+        "globalPhraseNumber": 292
+    },
+    {
+        "phrase": "et in vestem meam miserunt sortem",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "in",
+            "3": "vestem",
+            "4": "meam",
+            "5": "miserunt",
+            "6": "sortem"
+        },
+        "firstWord": "et",
+        "lastWord": "sortem",
+        "characterPhraseNumber": 189,
+        "globalPhraseNumber": 293
+    },
+    {
+        "phrase": "Et milites quidem haec fecerunt",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "milites",
+            "3": "quidem",
+            "4": "haec",
+            "5": "fecerunt"
+        },
+        "firstWord": "Et",
+        "lastWord": "fecerunt",
+        "characterPhraseNumber": 190,
+        "globalPhraseNumber": 294
+    },
+    {
+        "phrase": "Stabant autem juxta crucem Jesu mater ejus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Stabant",
+            "2": "autem",
+            "3": "juxta",
+            "4": "crucem",
+            "5": "Jesu",
+            "6": "mater",
+            "7": "ejus"
+        },
+        "firstWord": "Stabant",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 191,
+        "globalPhraseNumber": 295
+    },
+    {
+        "phrase": "et soror matris ejus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "soror",
+            "3": "matris",
+            "4": "ejus"
+        },
+        "firstWord": "et",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 192,
+        "globalPhraseNumber": 296
+    },
+    {
+        "phrase": "Maria Cleopae",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Maria",
+            "2": "Cleopae"
+        },
+        "firstWord": "Maria",
+        "lastWord": "Cleopae",
+        "characterPhraseNumber": 193,
+        "globalPhraseNumber": 297
+    },
+    {
+        "phrase": "et Maria Magdalene",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "Maria",
+            "3": "Magdalene"
+        },
+        "firstWord": "et",
+        "lastWord": "Magdalene",
+        "characterPhraseNumber": 194,
+        "globalPhraseNumber": 298
+    },
+    {
+        "phrase": "Cum vidisset ergo Jesus matrem",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Cum",
+            "2": "vidisset",
+            "3": "ergo",
+            "4": "Jesus",
+            "5": "matrem"
+        },
+        "firstWord": "Cum",
+        "lastWord": "matrem",
+        "characterPhraseNumber": 195,
+        "globalPhraseNumber": 299
+    },
+    {
+        "phrase": "et discipulum stantem",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "et",
+            "2": "discipulum",
+            "3": "stantem"
+        },
+        "firstWord": "et",
+        "lastWord": "stantem",
+        "characterPhraseNumber": 196,
+        "globalPhraseNumber": 300
+    },
+    {
+        "phrase": "quem diligebat",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "quem",
+            "2": "diligebat"
+        },
+        "firstWord": "quem",
+        "lastWord": "diligebat",
+        "characterPhraseNumber": 197,
+        "globalPhraseNumber": 301
+    },
+    {
+        "phrase": "dicit matri suae",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "dicit",
+            "2": "matri",
+            "3": "suae"
+        },
+        "firstWord": "dicit",
+        "lastWord": "suae",
+        "characterPhraseNumber": 198,
+        "globalPhraseNumber": 302
+    },
+    {
+        "phrase": "Mulier",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Mulier"
+        },
+        "firstWord": "Mulier",
+        "lastWord": "Mulier",
+        "characterPhraseNumber": 43,
+        "globalPhraseNumber": 303
+    },
+    {
+        "phrase": "ecce filius tuus",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "ecce",
+            "2": "filius",
+            "3": "tuus"
+        },
+        "firstWord": "ecce",
+        "lastWord": "tuus",
+        "characterPhraseNumber": 44,
+        "globalPhraseNumber": 304
+    },
+    {
+        "phrase": "Deinde dicit discipulo",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Deinde",
+            "2": "dicit",
+            "3": "discipulo"
+        },
+        "firstWord": "Deinde",
+        "lastWord": "discipulo",
+        "characterPhraseNumber": 199,
+        "globalPhraseNumber": 305
+    },
+    {
+        "phrase": "Ecce mater tua",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Ecce",
+            "2": "mater",
+            "3": "tua"
+        },
+        "firstWord": "Ecce",
+        "lastWord": "tua",
+        "characterPhraseNumber": 45,
+        "globalPhraseNumber": 306
+    },
+    {
+        "phrase": "Et ex illa hora accepit eam discipulus in sua",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "ex",
+            "3": "illa",
+            "4": "hora",
+            "5": "accepit",
+            "6": "eam",
+            "7": "discipulus",
+            "8": "in",
+            "9": "sua"
+        },
+        "firstWord": "Et",
+        "lastWord": "sua",
+        "characterPhraseNumber": 200,
+        "globalPhraseNumber": 307
+    },
+    {
+        "phrase": "Postea sciens Jesus quia omnia consummata sunt",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Postea",
+            "2": "sciens",
+            "3": "Jesus",
+            "4": "quia",
+            "5": "omnia",
+            "6": "consummata",
+            "7": "sunt"
+        },
+        "firstWord": "Postea",
+        "lastWord": "sunt",
+        "characterPhraseNumber": 201,
+        "globalPhraseNumber": 308
+    },
+    {
+        "phrase": "ut consummaretur Scriptura",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "ut",
+            "2": "consummaretur",
+            "3": "Scriptura"
+        },
+        "firstWord": "ut",
+        "lastWord": "Scriptura",
+        "characterPhraseNumber": 202,
+        "globalPhraseNumber": 309
+    },
+    {
+        "phrase": "dicit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "dicit"
+        },
+        "firstWord": "dicit",
+        "lastWord": "dicit",
+        "characterPhraseNumber": 203,
+        "globalPhraseNumber": 310
+    },
+    {
+        "phrase": "Sitio",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Sitio"
+        },
+        "firstWord": "Sitio",
+        "lastWord": "Sitio",
+        "characterPhraseNumber": 46,
+        "globalPhraseNumber": 311
+    },
+    {
+        "phrase": "Vas ergo erat positum aceto plenum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Vas",
+            "2": "ergo",
+            "3": "erat",
+            "4": "positum",
+            "5": "aceto",
+            "6": "plenum"
+        },
+        "firstWord": "Vas",
+        "lastWord": "plenum",
+        "characterPhraseNumber": 204,
+        "globalPhraseNumber": 312
+    },
+    {
+        "phrase": "Illi autem spongiam plenam aceto",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Illi",
+            "2": "autem",
+            "3": "spongiam",
+            "4": "plenam",
+            "5": "aceto"
+        },
+        "firstWord": "Illi",
+        "lastWord": "aceto",
+        "characterPhraseNumber": 205,
+        "globalPhraseNumber": 313
+    },
+    {
+        "phrase": "hyssopo circumponentes",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "hyssopo",
+            "2": "circumponentes"
+        },
+        "firstWord": "hyssopo",
+        "lastWord": "circumponentes",
+        "characterPhraseNumber": 206,
+        "globalPhraseNumber": 314
+    },
+    {
+        "phrase": "obtulerunt ori ejus",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "obtulerunt",
+            "2": "ori",
+            "3": "ejus"
+        },
+        "firstWord": "obtulerunt",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 207,
+        "globalPhraseNumber": 315
+    },
+    {
+        "phrase": "Cum ergo accepisset Jesus acetum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Cum",
+            "2": "ergo",
+            "3": "accepisset",
+            "4": "Jesus",
+            "5": "acetum"
+        },
+        "firstWord": "Cum",
+        "lastWord": "acetum",
+        "characterPhraseNumber": 208,
+        "globalPhraseNumber": 316
+    },
+    {
+        "phrase": "dixit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "dixit"
+        },
+        "firstWord": "dixit",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 209,
+        "globalPhraseNumber": 317
+    },
+    {
+        "phrase": "Consummatum est",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": "Consummatum",
+            "2": "est"
+        },
+        "firstWord": "Consummatum",
+        "lastWord": "est",
+        "characterPhraseNumber": 47,
+        "globalPhraseNumber": 318
+    },
+    {
+        "phrase": "Et inclinato capite tradidit spiritum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": "Et",
+            "2": "inclinato",
+            "3": "capite",
+            "4": "tradidit",
+            "5": "spiritum"
+        },
+        "firstWord": "Et",
+        "lastWord": "spiritum",
+        "characterPhraseNumber": 210,
+        "globalPhraseNumber": 319
     }
 ]
