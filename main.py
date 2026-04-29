@@ -1,16 +1,30 @@
-# This is a sample Python script.
+import os
+import json
+from utils.punctuation import split_into_phrases
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+def main():
+    input_file = os.path.join("data", "input.txt")
+    output_dir = "output"
+    output_file = os.path.join(output_dir, "output.json")
 
+    try:
+        with open(input_file, 'r', encoding='utf-8') as file:
+            text = file.read()
+    except FileNotFoundError:
+        print(f"Input file not found: {input_file}")
+        return
+    except Exception as e:
+        print(f"An error occurred while reading the input file: {e}")
+        return
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+    phrase_data = split_into_phrases(text)
 
+    os.makedirs(output_dir, exist_ok=True)
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+    with open(output_file, 'w', encoding='utf-8') as file:
+        json.dump(phrase_data, file, indent=4)
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+    print(f"Phrases saved to {output_file}")
+
+if __name__ == "__main__":
+    main()
