@@ -1,9 +1,14 @@
 import re
+from typing import List
 
-def parse_script_blocks(text: str) -> list[dict[str, str]]:
-    blocks = []
+from utils.models import ScriptBlock
+
+
+def parse_script_blocks(text: str) -> List[ScriptBlock]:
+    """Parses text into script blocks based on character names (e.g., 'CHARACTER:')."""
+    blocks: List[ScriptBlock] = []
     current_character = "UNKNOWN"
-    current_text = []
+    current_text: List[str] = []
 
     lines = text.splitlines()
 
@@ -12,23 +17,16 @@ def parse_script_blocks(text: str) -> list[dict[str, str]]:
         if not stripped_line:
             continue
 
-        if re.match(r'^[A-Z\s]+:$', stripped_line):
+        if re.match(r"^[A-Z\s]+:$", stripped_line):
             if current_text:
-                blocks.append({
-                    "character": current_character,
-                    "text": " ".join(current_text)
-                })
+                blocks.append(ScriptBlock(character=current_character, text=" ".join(current_text)))
                 current_text = []
 
             current_character = stripped_line[:-1].strip()
-
         else:
             current_text.append(stripped_line)
 
     if current_text:
-        blocks.append({
-            "character": current_character,
-            "text": " ".join(current_text)
-        })
+        blocks.append(ScriptBlock(character=current_character, text=" ".join(current_text)))
 
     return blocks

@@ -1,48 +1,56 @@
-import os
 import json
-from utils.characters import parse_script_blocks
-from utils.punctuation import split_into_phrases
-from utils.word_order import process_word_order
-from utils.word_order_bounds import add_word_boundaries
-from utils.counters import add_character_phrase_counts
+import logging
+import os
+from typing import List
 
-def main():
-    global final_data
+from utils.characters import parse_script_blocks
+from utils.counters import add_phrase_counts
+from utils.models import Phrase
+from utils.punctuation import split_into_phrases
+
+# Configure logging
+logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+
+
+def main() -> None:
+    """Main execution point for the Latin Text Parser."""
     input_file = os.path.join("data", "input.txt")
     output_dir = "output"
     output_file = os.path.join(output_dir, "output.json")
 
     try:
-        with open(input_file, 'r', encoding='utf-8') as file:
+        with open(input_file, "r", encoding="utf-8") as file:
             text = file.read()
     except FileNotFoundError:
-        print(f"Input file not found: {input_file}")
+        logging.error(f"Input file not found: {input_file}")
         return
-    except Exception as e:
-        print(f"An error occurred while reading the input file: {e}")
+    except IOError as e:
+        logging.error(f"IO error occurred while reading the input file: {e}")
         return
 
+    # Phase 1: Parse script blocks
     character_blocks = parse_script_blocks(text)
 
-    step_1_data = []
+    # Phase 2: Split blocks into phrases and enrich with word data
+    all_phrases: List[Phrase] = []
     for block in character_blocks:
-        phrases = split_into_phrases(block["text"])
-        for phrase_data in phrases:
-            phrase_data["character"] = block["character"]
-            step_1_data.append(phrase_data)
+        phrases = split_into_phrases(block.text, block.character)
+        all_phrases.extend(phrases)
 
-        step_2_data = process_word_order(step_1_data)
+    # Phase 3: Add sequence numbering
+    final_data = add_phrase_counts(all_phrases)
 
-        step_3_data = add_word_boundaries(step_2_data)
-
-        final_data = add_character_phrase_counts(step_3_data)
-
+    # Output results
     os.makedirs(output_dir, exist_ok=True)
+    try:
+        with open(output_file, "w", encoding="utf-8") as file:
+            # Convert Phrase objects to dictionaries for JSON serialization
+            json_output = [phrase.to_dict() for phrase in final_data]
+            json.dump(json_output, file, indent=4, ensure_ascii=False)
+        logging.info(f"Phrases successfully saved to {output_file}")
+    except IOError as e:
+        logging.error(f"Failed to write output file: {e}")
 
-    with open(output_file, 'w', encoding='utf-8') as file:
-        json.dump(final_data, file, indent=4)
-
-    print(f"Phrases saved to {output_file}")
 
 if __name__ == "__main__":
     main()

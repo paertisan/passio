@@ -1,24 +1,28 @@
-def add_character_phrase_counts(phrases_data: list[dict]) -> list[dict]:
+from typing import Dict, List
 
-    updated_results = []
+from utils.models import Phrase
 
-    character_tallies ={}
+
+def add_phrase_counts(phrases: List[Phrase]) -> List[Phrase]:
+    """Adds character-specific and global phrase numbers to a list of Phrase objects."""
+    updated_phrases: List[Phrase] = []
+    character_tallies: Dict[str, int] = {}
     global_tally = 0
 
-    for item in phrases_data:
-        character_name = item.get("character", "UNKNOWN")
-
-        current_count = character_tallies.get(character_name, 0) + 1
-        character_tallies[character_name] = current_count
-
+    for phrase in phrases:
         global_tally += 1
+        char_name = phrase.character
+        current_char_count = character_tallies.get(char_name, 0) + 1
+        character_tallies[char_name] = current_char_count
 
-        updated_item = {
-            **item,
-            "characterPhraseNumber": current_count,
-            "globalPhraseNumber": global_tally
-        }
+        # Use replace() to create a new frozen dataclass instance with updated counts
+        from dataclasses import replace
 
-        updated_results.append(updated_item)
+        updated_phrase = replace(
+            phrase,
+            character_phrase_number=current_char_count,
+            global_phrase_number=global_tally,
+        )
+        updated_phrases.append(updated_phrase)
 
-    return updated_results
+    return updated_phrases
