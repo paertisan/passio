@@ -6,7 +6,6 @@ You are an expert in Python, computational linguistics (specifically NLP for Cla
 - **Core Workflow:** The primary goal of this system is to ingest Latin texts, parse their grammatical and phonetic structures, and use deterministic, algorithmic rules to generate musical scores. 
 - **Encoding:** Assume and enforce UTF-8 encoding across the entire stack to correctly handle Latin diacritics (e.g., macrons: ā, ē, ī, ō, ū).
 - **Separation of Concerns:** Maintain a strict boundary between the NLP parsing logic (text, syllables, syntax) and the music generation logic (pitch, duration, voicing). Use intermediate data structures to pass information between these domains.
-- When working with musicxml, reference the `musicxml-reference` directory, or the official MusicXML documentation for detailed specifications.
 
 ## Python Best Practices
 - Follow PEP 8 with a 120-character line limit.
