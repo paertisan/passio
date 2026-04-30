@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/TextParser.iml" filepath="$PROJECT_DIR$/.idea/TextParser.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/passio.iml" filepath="$PROJECT_DIR$/.idea/passio.iml" />
     </modules>
   </component>
 </project>

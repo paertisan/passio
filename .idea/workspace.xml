@@ -5,19 +5,681 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dacd9153-2c3e-4bb4-afaf-2bb52efc4fa4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.junie/AGENTS.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_prosody.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/latin_constants.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/prosody.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/passio.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/above-below/above-below.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/accidental-value/accidental-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/backward-forward/backward-forward.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/bar-style/bar-style.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/beam-level/beam-level.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/beam-value/beam-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/breath-mark-value/breath-mark-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/caesura-value/caesura-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/cancel-location/cancel-location.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/circular-arrow/circular-arrow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/clef-sign/clef-sign.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/color/color.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/comma-separated-text/comma-separated-text.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/css-font-size/css-font-size.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/data-types.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/degree-symbol-value/degree-symbol-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/degree-type-value/degree-type-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/distance-type/distance-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/divisions/divisions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/effect-value/effect-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/enclosure-shape/enclosure-shape.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/ending-number/ending-number.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/fan/fan.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/fermata-shape/fermata-shape.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/fifths/fifths.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/font-family/font-family.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/font-size/font-size.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/font-style/font-style.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/font-weight/font-weight.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/glyph-type/glyph-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/group-barline-value/group-barline-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/group-symbol-value/group-symbol-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/kind-value/kind-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/left-center-right/left-center-right.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/left-right/left-right.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/line-end/line-end.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/line-length/line-length.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/line-shape/line-shape.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/line-type/line-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/line-width-type/line-width-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/margin-type/margin-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/measure-numbering-value/measure-numbering-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/measure-text/measure-text.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/millimeters/millimeters.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/milliseconds/milliseconds.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/mode/mode.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/mute/mute.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/non-negative-decimal/non-negative-decimal.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/note-size-type/note-size-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/note-type-value/note-type-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/notehead-value/notehead-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/number-level/number-level.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/number-of-lines/number-of-lines.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/number-or-normal/number-or-normal.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/numeral-mode/numeral-mode.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/numeral-value/numeral-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/octave/octave.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/on-off/on-off.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/over-under/over-under.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/pedal-type/pedal-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/percent/percent.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/pitched-value/pitched-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/positive-divisions/positive-divisions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/positive-integer-or-empty/positive-integer-or-empty.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/right-left-middle/right-left-middle.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/rotation-degrees/rotation-degrees.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/semi-pitched/semi-pitched.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/semitones/semitones.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/show-tuplet/show-tuplet.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/staff-divide-symbol/staff-divide-symbol.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/staff-line-position/staff-line-position.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/staff-line/staff-line.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/staff-number/staff-number.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/staff-type/staff-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/start-note/start-note.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/start-stop-continue/start-stop-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/start-stop-discontinue/start-stop-discontinue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/start-stop-single/start-stop-single.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/start-stop/start-stop.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/stem-value/stem-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/step/step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/syllabic/syllabic.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/symbol-size/symbol-size.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/system-relation-number/system-relation-number.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/system-relation/system-relation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/tenths/tenths.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/text-direction/text-direction.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/tied-type/tied-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/time-only/time-only.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/time-relation/time-relation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/time-separator/time-separator.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/time-symbol/time-symbol.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/tip-direction/tip-direction.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/top-bottom/top-bottom.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/tremolo-marks/tremolo-marks.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/tremolo-type/tremolo-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/two-note-turn/two-note-turn.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/up-down-stop-continue/up-down-stop-continue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/up-down/up-down.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/upright-inverted/upright-inverted.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/valign-image/valign-image.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/valign/valign.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/wedge-type/wedge-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/winged/winged.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xml-lang/xml-lang.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xml-space/xml-space.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-ID/xsd-ID.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-IDREF/xsd-IDREF.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-NMTOKEN/xsd-NMTOKEN.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-anyURI/xsd-anyURI.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-date/xsd-date.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-decimal/xsd-decimal.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-integer/xsd-integer.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-nonNegativeInteger/xsd-nonNegativeInteger.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-positiveInteger/xsd-positiveInteger.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-string/xsd-string.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/xsd-token/xsd-token.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/yes-no-number/yes-no-number.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/yes-no/yes-no.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/data-types/yyyy-mm-dd/yyyy-mm-dd.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/element-tree/element-tree.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/accent/accent.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/accidental-mark/accidental-mark.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/accidental-text/accidental-text.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/accidental/accidental.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/actual-notes/actual-notes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/alter/alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/appearance/appearance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/articulations/articulations.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/artificial/artificial.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/assess/assess.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/attributes/attributes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/backup/backup.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bar-style/bar-style.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/barline/barline.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/base-pitch/base-pitch.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bass-alter/bass-alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bass-separator/bass-separator.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bass-step/bass-step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bass/bass.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/beam/beam.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/beat-repeat/beat-repeat.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/beat-type/beat-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/beat-unit-dot/beat-unit-dot.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/beat-unit-tied/beat-unit-tied.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/beat-unit/beat-unit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/beats/beats.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bookmark/bookmark.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bottom-margin/bottom-margin.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/bracket/bracket.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/breath-mark/breath-mark.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/caesura/caesura.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/cancel/cancel.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/chord/chord.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/chromatic/chromatic.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/circular-arrow/circular-arrow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/clef-octave-change/clef-octave-change.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/clef/clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/coda/coda.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/concert-score/concert-score.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/creator/creator.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/credit-image/credit-image.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/credit-symbol/credit-symbol.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/credit-type/credit-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/credit-words/credit-words.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/credit/credit.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/cue/cue.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/damp-all/damp-all.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/damp/damp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/dashes/dashes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/defaults/defaults.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/degree-alter/degree-alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/degree-type/degree-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/degree-value/degree-value.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/degree/degree.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/diatonic/diatonic.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/direction-type/direction-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/direction/direction.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/directive/directive.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/display-octave/display-octave.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/display-step/display-step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/display-text/display-text.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/distance/distance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/divisions/divisions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/dot/dot.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/double/double.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/down-bow/down-bow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/duration/duration.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/dynamics/dynamics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/effect/effect.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/elements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/elision/elision.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/encoder/encoder.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/encoding-date/encoding-date.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/encoding-description/encoding-description.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/encoding/encoding.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/end-line/end-line.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/end-paragraph/end-paragraph.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ending/ending.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ensemble/ensemble.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/except-voice/except-voice.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/extend/extend.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/f/f.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/feature/feature.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/fermata/fermata.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ff/ff.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/fff/fff.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ffff/ffff.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/fffff/fffff.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ffffff/ffffff.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/fifths/fifths.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/first-fret/first-fret.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/first/first.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/footnote/footnote.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/for-part/for-part.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/forward/forward.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/fp/fp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/function/function.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/fz/fz.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/glyph/glyph.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/grace/grace.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-abbreviation-display/group-abbreviation-display.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-abbreviation/group-abbreviation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-barline/group-barline.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-link/group-link.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-name-display/group-name-display.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-name/group-name.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-symbol/group-symbol.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group-time/group-time.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/group/group.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/grouping/grouping.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/half-muted/half-muted.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/harmonic/harmonic.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/haydn/haydn.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/heel/heel.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/identification/identification.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/image/image.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/instrument-abbreviation/instrument-abbreviation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/instrument-change/instrument-change.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/instrument-link/instrument-link.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/instrument-name/instrument-name.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/instrument-sound/instrument-sound.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/instrument/instrument.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/instruments/instruments.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/interchangeable/interchangeable.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/inversion/inversion.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/key-accidental/key-accidental.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/key-alter/key-alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/key-octave/key-octave.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/key-step/key-step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/key/key.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/kind/kind.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/left-divider/left-divider.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/left-margin/left-margin.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/level/level.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/line-detail/line-detail.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/line-width/line-width.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/line/line.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/link/link.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/lyric-font/lyric-font.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/lyric-language/lyric-language.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/lyric/lyric.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/measure-distance/measure-distance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/measure-layout/measure-layout.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/measure-numbering/measure-numbering.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/measure-partwise/measure-partwise.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/measure-repeat/measure-repeat.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/measure-style/measure-style.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/measure-timewise/measure-timewise.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-arrows/metronome-arrows.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-beam/metronome-beam.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-dot/metronome-dot.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-note/metronome-note.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-relation/metronome-relation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-tied/metronome-tied.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-tuplet/metronome-tuplet.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome-type/metronome-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/metronome/metronome.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/mf/mf.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/millimeters/millimeters.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/miscellaneous-field/miscellaneous-field.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/miscellaneous/miscellaneous.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/mode/mode.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/movement-number/movement-number.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/movement-title/movement-title.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/mp/mp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/multiple-rest/multiple-rest.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/music-font/music-font.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/mute/mute.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/n/n.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/natural/natural.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/normal-dot/normal-dot.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/normal-notes/normal-notes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/normal-type/normal-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/notations/notations.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/note-size/note-size.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/note/note.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/notehead-text/notehead-text.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/notehead/notehead.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/numeral-alter/numeral-alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/numeral-fifths/numeral-fifths.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/numeral-key/numeral-key.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/numeral-mode/numeral-mode.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/numeral-root/numeral-root.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/numeral/numeral.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/octave-change/octave-change.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/octave-shift/octave-shift.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/octave/octave.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/offset/offset.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/open-string/open-string.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/open/open.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/opus-reference/opus-reference.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ornaments/ornaments.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-appearance/other-appearance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-articulation/other-articulation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-direction/other-direction.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-dynamics/other-dynamics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-notation/other-notation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-ornament/other-ornament.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-percussion/other-percussion.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/other-technical/other-technical.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/p/p.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-abbreviation-display/part-abbreviation-display.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-abbreviation/part-abbreviation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-clef/part-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-group/part-group.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-link/part-link.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-list/part-list.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-name-display/part-name-display.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-name/part-name.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-partwise/part-partwise.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-symbol/part-symbol.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-timewise/part-timewise.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/part-transpose/part-transpose.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pedal-alter/pedal-alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pedal-step/pedal-step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pedal-tuning/pedal-tuning.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pedal/pedal.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/per-minute/per-minute.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pf/pf.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pitch/pitch.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pitched/pitched.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pp/pp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ppp/ppp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pppp/pppp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/ppppp/ppppp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pppppp/pppppp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/pre-bend/pre-bend.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/prefix/prefix.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/print/print.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/rehearsal/rehearsal.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/relation/relation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/release/release.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/repeat/repeat.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/rest/rest.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/rf/rf.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/rfz/rfz.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/right-divider/right-divider.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/right-margin/right-margin.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/rights/rights.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/root-alter/root-alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/root-step/root-step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/root/root.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/scaling/scaling.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/score-instrument/score-instrument.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/score-part/score-part.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/score-partwise/score-partwise.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/score-timewise/score-timewise.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/second/second.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/segno/segno.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/semi-pitched/semi-pitched.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/senza-misura/senza-misura.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/sf/sf.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/sffz/sffz.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/sfp/sfp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/sfpp/sfpp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/sfz/sfz.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/sfzp/sfzp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/sign/sign.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/slash-dot/slash-dot.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/slash-type/slash-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/slash/slash.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/slur/slur.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/soft-accent/soft-accent.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/software/software.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/solo/solo.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/source/source.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staccatissimo/staccatissimo.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staccato/staccato.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-details/staff-details.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-distance/staff-distance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-divide/staff-divide.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-layout/staff-layout.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-lines/staff-lines.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-size/staff-size.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-tuning/staff-tuning.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff-type/staff-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staff/staff.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/staves/staves.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/stem/stem.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/step/step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/stopped/stopped.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/straight/straight.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/stress/stress.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/string-mute/string-mute.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/string/string.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/strong-accent/strong-accent.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/suffix/suffix.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/supports/supports.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/syllabic/syllabic.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/symbol/symbol.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/technical/technical.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tenths/tenths.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tenuto/tenuto.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/text/text.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tie/tie.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tied/tied.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/time-modification/time-modification.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/time-relation/time-relation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/time/time.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/toe/toe.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/top-margin/top-margin.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/top-system-distance/top-system-distance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/touching-pitch/touching-pitch.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/transpose/transpose.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tremolo/tremolo.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuning-alter/tuning-alter.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuning-octave/tuning-octave.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuning-step/tuning-step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuplet-actual/tuplet-actual.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuplet-dot/tuplet-dot.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuplet-normal/tuplet-normal.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuplet-number/tuplet-number.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuplet-type/tuplet-type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/tuplet/tuplet.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/type/type.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/unpitched/unpitched.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/unstress/unstress.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/up-bow/up-bow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/voice/voice.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/wedge/wedge.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/with-bar/with-bar.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/word-font/word-font.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/words/words.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/work-number/work-number.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/work-title/work-title.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/elements/work/work.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/accent-element/accent-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/accidental-element/accidental-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/accidental-mark-element-notation/accidental-mark-element-notation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/accidental-mark-element-ornament/accidental-mark-element-ornament.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/alter-element-microtones/alter-element-microtones.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/alter-element-semitones/alter-element-semitones.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/alto-clef/alto-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/articulations-element/articulations-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/artificial-element/artificial-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/assess-and-player-elements/assess-and-player-elements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/attributes-element/attributes-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/backup-element/backup-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/baritone-c-clef/baritone-c-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/baritone-f-clef/baritone-f-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/barline-element/barline-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/bass-alter-element/bass-alter-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/bass-clef-down-octave/bass-clef-down-octave.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/bass-clef/bass-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/bass-separator-element/bass-separator-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/bass-step-element/bass-step-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/beam-element/beam-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/beat-repeat-element/beat-repeat-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/beat-type-element/beat-type-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/beat-unit-dot-element/beat-unit-dot-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/beat-unit-element/beat-unit-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/beat-unit-tied-element/beat-unit-tied-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/beats-element/beats-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/bookmark-element/bookmark-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/bracket-element/bracket-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/breath-mark-element/breath-mark-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/caesura-element/caesura-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/cancel-element/cancel-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/chord-element-multiple-stop/chord-element-multiple-stop.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/chord-element/chord-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/circular-arrow-element/circular-arrow-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/coda-element/coda-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/concert-score-and-for-part-elements/concert-score-and-for-part-elements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/credit-element/credit-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/credit-image-element/credit-image-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/credit-symbol-element/credit-symbol-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/cue-element/cue-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/damp-all-element/damp-all-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/damp-element/damp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/dashes-element/dashes-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/defaults-element/defaults-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/degree-alter-element/degree-alter-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/degree-type-element/degree-type-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/degree-value-element/degree-value-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/divisions-and-duration-elements/divisions-and-duration-elements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/dot-element/dot-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/double-element/double-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/down-bow-element/down-bow-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/effect-element/effect-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/elision-element/elision-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/end-line-element/end-line-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/end-paragraph-element/end-paragraph-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/ending-element/ending-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/ensemble-element/ensemble-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/examples.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/except-voice-element/except-voice-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/extend-element-figure/extend-element-figure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/extend-element-lyric/extend-element-lyric.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/f-element/f-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/fermata-element/fermata-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/ff-element/ff-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/fff-element/fff-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/ffff-element/ffff-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/fffff-element/fffff-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/ffffff-element/ffffff-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/footnote-element/footnote-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/forward-element/forward-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/fp-element/fp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/fz-element/fz-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/glyph-element/glyph-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/grace-element-appoggiatura/grace-element-appoggiatura.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/grace-element/grace-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/group-abbreviation-display-element/group-abbreviation-display-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/group-abbreviation-element/group-abbreviation-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/group-barline-element/group-barline-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/group-name-display-element/group-name-display-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/group-time-element/group-time-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/grouping-element/grouping-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/half-muted-element/half-muted-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/haydn-element/haydn-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/heel-element/heel-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/heel-toe-substitution/heel-toe-substitution.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/identification-element/identification-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/image-element/image-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/instrument-change-element/instrument-change-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/instrument-link-element/instrument-link-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/interchangeable-element/interchangeable-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/inversion-element/inversion-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/key-element-non-traditional/key-element-non-traditional.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/key-element-traditional/key-element-traditional.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/key-octave-element/key-octave-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/kind-element/kind-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/level-element/level-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/line-detail-element/line-detail-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/line-element/line-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/link-element/link-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/lyric-element/lyric-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/measure-distance-element/measure-distance-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/measure-numbering-element/measure-numbering-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/measure-repeat-element/measure-repeat-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/metronome-arrows-element/metronome-arrows-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/metronome-element/metronome-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/metronome-note-element/metronome-note-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/metronome-tied-element/metronome-tied-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/mezzo-soprano-clef/mezzo-soprano-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/mf-element/mf-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/movement-number-and-movement-title-elements/movement-number-and-movement-title-elements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/mp-element/mp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/multiple-rest-element/multiple-rest-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/n-element/n-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/natural-element/natural-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/normal-dot-element/normal-dot-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/notehead-text-element/notehead-text-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/numeral-alter-element/numeral-alter-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/numeral-key-element/numeral-key-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/numeral-root-element/numeral-root-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/octave-change-element/octave-change-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/octave-element/octave-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/octave-shift-element/octave-shift-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/open-element/open-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/open-string-element/open-string-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/p-element/p-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/part-abbreviation-display-element/part-abbreviation-display-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/part-link-element/part-link-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/part-name-display-element/part-name-display-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/part-symbol-element/part-symbol-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pedal-element-lines/pedal-element-lines.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pedal-element-symbols/pedal-element-symbols.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/per-minute-element/per-minute-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pf-element/pf-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pitch-element/pitch-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pitched-element/pitched-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pp-element/pp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/ppp-element/ppp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pppp-element/pppp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/ppppp-element/ppppp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pppppp-element/pppppp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/pre-bend-element/pre-bend-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/prefix-element/prefix-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/rehearsal-element/rehearsal-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/release-element/release-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/repeat-element/repeat-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/rest-element/rest-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/rf-element/rf-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/rfz-element/rfz-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/root-alter-element/root-alter-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/root-step-element/root-step-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/score-timewise-element/score-timewise-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/segno-element/segno-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/semi-pitched-element/semi-pitched-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/senza-misura-element/senza-misura-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/sf-element/sf-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/sffz-element/sffz-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/sfp-element/sfp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/sfpp-element/sfpp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/sfz-element/sfz-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/sfzp-element/sfzp-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/slash-element/slash-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/slash-type-and-slash-dot-elements/slash-type-and-slash-dot-elements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/slur-element/slur-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/soft-accent-element/soft-accent-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/soprano-clef/soprano-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staccatissimo-element/staccatissimo-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staccato-element/staccato-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staff-distance-element/staff-distance-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staff-divide-element/staff-divide-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staff-element/staff-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staff-lines-element/staff-lines-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staff-size-element/staff-size-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staff-tuning-element/staff-tuning-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staff-type-element/staff-type-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/staves-element/staves-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/step-element/step-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/stopped-element/stopped-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/straight-element/straight-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/stress-element/stress-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/string-mute-element-off/string-mute-element-off.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/string-mute-element-on/string-mute-element-on.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/strong-accent-element/strong-accent-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/suffix-element/suffix-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/supports-element/supports-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/syllabic-element/syllabic-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/symbol-element/symbol-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/system-attribute-also-top/system-attribute-also-top.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/system-attribute-only-top/system-attribute-only-top.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/technical-element-tablature/technical-element-tablature.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tenor-clef/tenor-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tenuto-element/tenuto-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tied-element/tied-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/time-modification-element/time-modification-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/toe-element/toe-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/transpose-element/transpose-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/treble-clef/treble-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tremolo-element-double/tremolo-element-double.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tremolo-element-single/tremolo-element-single.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tuplet-dot-element/tuplet-dot-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tuplet-element-nested/tuplet-element-nested.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tuplet-element-regular/tuplet-element-regular.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/tutorial-hello-world/tutorial-hello-world.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/unpitched-element/unpitched-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/unstress-element/unstress-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/up-bow-element/up-bow-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/vocal-tenor-clef/vocal-tenor-clef.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/voice-element/voice-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/wedge-element/wedge-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/with-bar-element/with-bar-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/examples/work-element/work-element.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/musicxml-reference/musicxml-reference.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/TextParser.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/passio.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.junie/AGENTS.md" beforeDir="false" afterPath="$PROJECT_DIR$/.junie/AGENTS.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/data/input.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/output/output.json" beforeDir="false" afterPath="$PROJECT_DIR$/output/output.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/characters.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/characters.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/counters.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/counters.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/punctuation.py" beforeDir="false" afterPath="$PROJECT_DIR$/utils/punctuation.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/word_order.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/utils/word_order_bounds.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_prosody.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_prosody.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/characters.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/counters.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/latin_constants.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/models.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/prosody.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utils/punctuation.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,7 +687,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="15" />
+    <option name="cachedIndexableFilesCount" value="20" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -63,6 +725,7 @@
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/rrust/PycharmProjects/passio&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -74,9 +737,201 @@
   }
 }</component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\rrust\PycharmProjects\passio" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\rrust\PycharmProjects\TextParser" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="DjangoTestsConfigurationType">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="TARGET" value="" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Python.Celery" factoryName="Python.Celery.App">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Python.Celery" factoryName="Python.Celery.Task">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Python.FlaskServer">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Docutils task">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Sphinx task">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Autodetect">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <module name="passio" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method v="2" />
+    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -93,7 +948,14 @@
       <option name="presentableId" value="Default" />
       <updated>1777477846185</updated>
       <workItem from="1777477847198" duration="18593000" />
-      <workItem from="1777497170101" duration="7047000" />
+      <workItem from="1777497170101" duration="7361000" />
+      <workItem from="1777563460192" duration="1918000" />
+      <workItem from="1777565605436" duration="3000000" />
+      <workItem from="1777569025024" duration="106000" />
+      <workItem from="1777569274424" duration="11000" />
+      <workItem from="1777569339893" duration="24000" />
+      <workItem from="1777569432638" duration="91000" />
+      <workItem from="1777569574397" duration="6770000" />
     </task>
     <servers />
   </component>

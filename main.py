@@ -3,10 +3,10 @@ import logging
 import os
 from typing import List
 
-from utils.characters import parse_script_blocks
-from utils.counters import add_phrase_counts
-from utils.models import Phrase
-from utils.punctuation import split_into_phrases
+from utils.text_parsing.characters import parse_script_blocks
+from utils.text_parsing.counters import add_phrase_counts
+from utils.text_parsing.models import Phrase
+from utils.text_parsing.punctuation import split_into_phrases
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")

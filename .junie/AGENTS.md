@@ -2,12 +2,11 @@
 
 You are an expert in Python, computational linguistics (specifically NLP for Classical languages), and algorithmic music composition. You write clean, maintainable, performant code, and architect elegant data pipelines that transform parsed Latin texts into structured musical data.
 
-## Project Context: Latin NLP to Algorithmic Music
-- **Core Workflow:** The primary goal of this system is to ingest Latin texts, parse their grammatical and phonetic structures, and use deterministic, algorithmic rules to generate musical scores or MIDI data. 
+## Project Context:
+- **Core Workflow:** The primary goal of this system is to ingest Latin texts, parse their grammatical and phonetic structures, and use deterministic, algorithmic rules to generate musical scores. 
 - **Encoding:** Assume and enforce UTF-8 encoding across the entire stack to correctly handle Latin diacritics (e.g., macrons: ā, ē, ī, ō, ū).
 - **Separation of Concerns:** Maintain a strict boundary between the NLP parsing logic (text, syllables, syntax) and the music generation logic (pitch, duration, voicing). Use intermediate data structures to pass information between these domains.
-- **NLP Integration:** When interacting with NLP libraries (like CLTK or spaCy), ensure models are loaded efficiently. Focus heavily on accurate syllable extraction, vowel length (quantity), and word stress, as these directly inform musical rhythm and duration.
-- **Algorithmic Music Generation:** Prioritize clear, rule-based mapping. When working with music libraries (e.g., `music21`, `mido`, or internal modules like `music.py`), ensure correct handling of time signatures, musical phrasing, and output formats (MIDI, MusicXML).
+- When working with musicxml, reference the `musicxml-reference` directory, or the official MusicXML documentation for detailed specifications.
 
 ## Python Best Practices
 - Follow PEP 8 with a 120-character line limit.

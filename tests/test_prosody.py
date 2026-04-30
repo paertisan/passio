@@ -4,7 +4,7 @@ import os
 # Add the project root to sys.path to allow importing from utils
 sys.path.append(os.getcwd())
 
-from utils.prosody import syllabify, get_stress_index
+from utils.text_parsing.prosody import syllabify, get_stress_index
 
 def test_prosody():
     test_cases = [
