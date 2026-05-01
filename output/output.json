@@ -11006,8 +11006,8 @@
         "globalPhraseNumber": 238
     },
     {
-        "phrase": "hora quasi sexta et dicit Judaeis",
-        "punctuation": ":",
+        "phrase": "hora quasi sexta",
+        "punctuation": ",",
         "character": "EVANGELISTA",
         "wordOrder": {
             "1": {
@@ -11036,8 +11036,19 @@
                     "ta"
                 ],
                 "stressedSyllableIndex": 1
-            },
-            "4": {
+            }
+        },
+        "firstWord": "hora",
+        "lastWord": "sexta",
+        "characterPhraseNumber": 150,
+        "globalPhraseNumber": 239
+    },
+    {
+        "phrase": "et dicit Judaeis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
                 "word": "et",
                 "syllableCount": 1,
                 "syllables": [
@@ -11045,7 +11056,7 @@
                 ],
                 "stressedSyllableIndex": 1
             },
-            "5": {
+            "2": {
                 "word": "dicit",
                 "syllableCount": 2,
                 "syllables": [
@@ -11054,7 +11065,7 @@
                 ],
                 "stressedSyllableIndex": 1
             },
-            "6": {
+            "3": {
                 "word": "Judaeis",
                 "syllableCount": 2,
                 "syllables": [
@@ -11064,10 +11075,10 @@
                 "stressedSyllableIndex": 1
             }
         },
-        "firstWord": "hora",
+        "firstWord": "et",
         "lastWord": "Judaeis",
-        "characterPhraseNumber": 150,
-        "globalPhraseNumber": 239
+        "characterPhraseNumber": 151,
+        "globalPhraseNumber": 240
     },
     {
         "phrase": "Ecce rex vester",
@@ -11104,7 +11115,7 @@
         "firstWord": "Ecce",
         "lastWord": "vester",
         "characterPhraseNumber": 24,
-        "globalPhraseNumber": 240
+        "globalPhraseNumber": 241
     },
     {
         "phrase": "Illi autem clamabant",
@@ -11142,8 +11153,8 @@
         },
         "firstWord": "Illi",
         "lastWord": "clamabant",
-        "characterPhraseNumber": 151,
-        "globalPhraseNumber": 241
+        "characterPhraseNumber": 152,
+        "globalPhraseNumber": 242
     },
     {
         "phrase": "Tolle",
@@ -11163,7 +11174,7 @@
         "firstWord": "Tolle",
         "lastWord": "Tolle",
         "characterPhraseNumber": 25,
-        "globalPhraseNumber": 242
+        "globalPhraseNumber": 243
     },
     {
         "phrase": "tolle",
@@ -11183,7 +11194,7 @@
         "firstWord": "tolle",
         "lastWord": "tolle",
         "characterPhraseNumber": 26,
-        "globalPhraseNumber": 243
+        "globalPhraseNumber": 244
     },
     {
         "phrase": "crucifige eum",
@@ -11213,7 +11224,7 @@
         "firstWord": "crucifige",
         "lastWord": "eum",
         "characterPhraseNumber": 27,
-        "globalPhraseNumber": 244
+        "globalPhraseNumber": 245
     },
     {
         "phrase": "Dicit eis Pilatus",
@@ -11251,8 +11262,8 @@
         },
         "firstWord": "Dicit",
         "lastWord": "Pilatus",
-        "characterPhraseNumber": 152,
-        "globalPhraseNumber": 245
+        "characterPhraseNumber": 153,
+        "globalPhraseNumber": 246
     },
     {
         "phrase": "Regem vestrum crucifigam",
@@ -11292,7 +11303,7 @@
         "firstWord": "Regem",
         "lastWord": "crucifigam",
         "characterPhraseNumber": 25,
-        "globalPhraseNumber": 246
+        "globalPhraseNumber": 247
     },
     {
         "phrase": "Responderunt Pontifices",
@@ -11324,8 +11335,8 @@
         },
         "firstWord": "Responderunt",
         "lastWord": "Pontifices",
-        "characterPhraseNumber": 153,
-        "globalPhraseNumber": 247
+        "characterPhraseNumber": 154,
+        "globalPhraseNumber": 248
     },
     {
         "phrase": "Non habemus regem",
@@ -11363,7 +11374,7 @@
         "firstWord": "Non",
         "lastWord": "regem",
         "characterPhraseNumber": 28,
-        "globalPhraseNumber": 248
+        "globalPhraseNumber": 249
     },
     {
         "phrase": "nisi Caesarem",
@@ -11393,11 +11404,11 @@
         "firstWord": "nisi",
         "lastWord": "Caesarem",
         "characterPhraseNumber": 29,
-        "globalPhraseNumber": 249
+        "globalPhraseNumber": 250
     },
     {
-        "phrase": "Tunc ergo tradidit eis illum",
-        "punctuation": ",",
+        "phrase": "Tunc ergo tradidit eis illum ut crucifigeretur",
+        "punctuation": ".",
         "character": "EVANGELISTA",
         "wordOrder": {
             "1": {
@@ -11444,19 +11455,8 @@
                     "lum"
                 ],
                 "stressedSyllableIndex": 1
-            }
-        },
-        "firstWord": "Tunc",
-        "lastWord": "illum",
-        "characterPhraseNumber": 154,
-        "globalPhraseNumber": 250
-    },
-    {
-        "phrase": "ut crucifigeretur",
-        "punctuation": ".",
-        "character": "EVANGELISTA",
-        "wordOrder": {
-            "1": {
+            },
+            "6": {
                 "word": "ut",
                 "syllableCount": 1,
                 "syllables": [
@@ -11464,7 +11464,7 @@
                 ],
                 "stressedSyllableIndex": 1
             },
-            "2": {
+            "7": {
                 "word": "crucifigeretur",
                 "syllableCount": 6,
                 "syllables": [
@@ -11478,7 +11478,7 @@
                 "stressedSyllableIndex": 4
             }
         },
-        "firstWord": "ut",
+        "firstWord": "Tunc",
         "lastWord": "crucifigeretur",
         "characterPhraseNumber": 155,
         "globalPhraseNumber": 251

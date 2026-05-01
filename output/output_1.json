@@ -1,0 +1,2700 @@
+[
+    {
+        "phrase": "Haec cum dixisset Jesus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Haec",
+                "syllableCount": 1,
+                "syllables": [
+                    "Haec"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "cum",
+                "syllableCount": 1,
+                "syllables": [
+                    "cum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "dixisset",
+                "syllableCount": 3,
+                "syllables": [
+                    "di",
+                    "xis",
+                    "set"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "4": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Haec",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 1
+    },
+    {
+        "phrase": "egressus est cum discipulis suis trans torrentem Cedron",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "egressus",
+                "syllableCount": 3,
+                "syllables": [
+                    "e",
+                    "gres",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "2": {
+                "word": "est",
+                "syllableCount": 1,
+                "syllables": [
+                    "est"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "cum",
+                "syllableCount": 1,
+                "syllables": [
+                    "cum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "discipulis",
+                "syllableCount": 4,
+                "syllables": [
+                    "dis",
+                    "ci",
+                    "pu",
+                    "lis"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "5": {
+                "word": "suis",
+                "syllableCount": 2,
+                "syllables": [
+                    "su",
+                    "is"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "6": {
+                "word": "trans",
+                "syllableCount": 1,
+                "syllables": [
+                    "trans"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "7": {
+                "word": "torrentem",
+                "syllableCount": 3,
+                "syllables": [
+                    "tor",
+                    "ren",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "8": {
+                "word": "Cedron",
+                "syllableCount": 2,
+                "syllables": [
+                    "Ce",
+                    "dron"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "egressus",
+        "lastWord": "Cedron",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 2
+    },
+    {
+        "phrase": "ubi erat hortus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "ubi",
+                "syllableCount": 2,
+                "syllables": [
+                    "u",
+                    "bi"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "erat",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "hortus",
+                "syllableCount": 2,
+                "syllables": [
+                    "hor",
+                    "tus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "ubi",
+        "lastWord": "hortus",
+        "characterPhraseNumber": 3,
+        "globalPhraseNumber": 3
+    },
+    {
+        "phrase": "in quem introivit ipse",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "in",
+                "syllableCount": 1,
+                "syllables": [
+                    "in"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "quem",
+                "syllableCount": 1,
+                "syllables": [
+                    "quem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "introivit",
+                "syllableCount": 4,
+                "syllables": [
+                    "in",
+                    "tro",
+                    "i",
+                    "vit"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "4": {
+                "word": "ipse",
+                "syllableCount": 2,
+                "syllables": [
+                    "ip",
+                    "se"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "in",
+        "lastWord": "ipse",
+        "characterPhraseNumber": 4,
+        "globalPhraseNumber": 4
+    },
+    {
+        "phrase": "et discipuli ejus",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "discipuli",
+                "syllableCount": 4,
+                "syllables": [
+                    "dis",
+                    "ci",
+                    "pu",
+                    "li"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "ejus",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "jus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 5,
+        "globalPhraseNumber": 5
+    },
+    {
+        "phrase": "Sciebat autem et Judas",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Sciebat",
+                "syllableCount": 3,
+                "syllables": [
+                    "Sci",
+                    "e",
+                    "bat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "autem",
+                "syllableCount": 2,
+                "syllables": [
+                    "au",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "Judas",
+                "syllableCount": 2,
+                "syllables": [
+                    "Ju",
+                    "das"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Sciebat",
+        "lastWord": "Judas",
+        "characterPhraseNumber": 6,
+        "globalPhraseNumber": 6
+    },
+    {
+        "phrase": "qui tradebat eum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "qui",
+                "syllableCount": 1,
+                "syllables": [
+                    "qui"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "tradebat",
+                "syllableCount": 3,
+                "syllables": [
+                    "tra",
+                    "de",
+                    "bat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "eum",
+                "syllableCount": 1,
+                "syllables": [
+                    "eum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "qui",
+        "lastWord": "eum",
+        "characterPhraseNumber": 7,
+        "globalPhraseNumber": 7
+    },
+    {
+        "phrase": "locum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "locum",
+                "syllableCount": 2,
+                "syllables": [
+                    "lo",
+                    "cum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "locum",
+        "lastWord": "locum",
+        "characterPhraseNumber": 8,
+        "globalPhraseNumber": 8
+    },
+    {
+        "phrase": "quia frequenter Jesus convenerat illuc cum discipulis suis",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "quia",
+                "syllableCount": 1,
+                "syllables": [
+                    "quia"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "frequenter",
+                "syllableCount": 3,
+                "syllables": [
+                    "fre",
+                    "quen",
+                    "ter"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "convenerat",
+                "syllableCount": 4,
+                "syllables": [
+                    "con",
+                    "ve",
+                    "ne",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "5": {
+                "word": "illuc",
+                "syllableCount": 2,
+                "syllables": [
+                    "il",
+                    "luc"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "6": {
+                "word": "cum",
+                "syllableCount": 1,
+                "syllables": [
+                    "cum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "7": {
+                "word": "discipulis",
+                "syllableCount": 4,
+                "syllables": [
+                    "dis",
+                    "ci",
+                    "pu",
+                    "lis"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "8": {
+                "word": "suis",
+                "syllableCount": 2,
+                "syllables": [
+                    "su",
+                    "is"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "quia",
+        "lastWord": "suis",
+        "characterPhraseNumber": 9,
+        "globalPhraseNumber": 9
+    },
+    {
+        "phrase": "Judas ergo cum accepisset cohortem",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Judas",
+                "syllableCount": 2,
+                "syllables": [
+                    "Ju",
+                    "das"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "cum",
+                "syllableCount": 1,
+                "syllables": [
+                    "cum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "accepisset",
+                "syllableCount": 4,
+                "syllables": [
+                    "ac",
+                    "ce",
+                    "pis",
+                    "set"
+                ],
+                "stressedSyllableIndex": 3
+            },
+            "5": {
+                "word": "cohortem",
+                "syllableCount": 3,
+                "syllables": [
+                    "co",
+                    "hor",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 2
+            }
+        },
+        "firstWord": "Judas",
+        "lastWord": "cohortem",
+        "characterPhraseNumber": 10,
+        "globalPhraseNumber": 10
+    },
+    {
+        "phrase": "et a pontificibus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "a",
+                "syllableCount": 1,
+                "syllables": [
+                    "a"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "pontificibus",
+                "syllableCount": 5,
+                "syllables": [
+                    "pon",
+                    "ti",
+                    "fi",
+                    "ci",
+                    "bus"
+                ],
+                "stressedSyllableIndex": 3
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "pontificibus",
+        "characterPhraseNumber": 11,
+        "globalPhraseNumber": 11
+    },
+    {
+        "phrase": "et pharisaeis ministros",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "pharisaeis",
+                "syllableCount": 3,
+                "syllables": [
+                    "pha",
+                    "ri",
+                    "saeis"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "ministros",
+                "syllableCount": 3,
+                "syllables": [
+                    "mi",
+                    "nis",
+                    "tros"
+                ],
+                "stressedSyllableIndex": 2
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "ministros",
+        "characterPhraseNumber": 12,
+        "globalPhraseNumber": 12
+    },
+    {
+        "phrase": "venit illuc cum lanternis",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "venit",
+                "syllableCount": 2,
+                "syllables": [
+                    "ve",
+                    "nit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "illuc",
+                "syllableCount": 2,
+                "syllables": [
+                    "il",
+                    "luc"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "cum",
+                "syllableCount": 1,
+                "syllables": [
+                    "cum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "lanternis",
+                "syllableCount": 3,
+                "syllables": [
+                    "lan",
+                    "ter",
+                    "nis"
+                ],
+                "stressedSyllableIndex": 2
+            }
+        },
+        "firstWord": "venit",
+        "lastWord": "lanternis",
+        "characterPhraseNumber": 13,
+        "globalPhraseNumber": 13
+    },
+    {
+        "phrase": "et facibus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "facibus",
+                "syllableCount": 3,
+                "syllables": [
+                    "fa",
+                    "ci",
+                    "bus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "facibus",
+        "characterPhraseNumber": 14,
+        "globalPhraseNumber": 14
+    },
+    {
+        "phrase": "et armis",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "armis",
+                "syllableCount": 2,
+                "syllables": [
+                    "ar",
+                    "mis"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "armis",
+        "characterPhraseNumber": 15,
+        "globalPhraseNumber": 15
+    },
+    {
+        "phrase": "Jesus itaque sciens omnia",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "itaque",
+                "syllableCount": 3,
+                "syllables": [
+                    "i",
+                    "ta",
+                    "que"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "sciens",
+                "syllableCount": 2,
+                "syllables": [
+                    "sci",
+                    "ens"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "omnia",
+                "syllableCount": 3,
+                "syllables": [
+                    "om",
+                    "ni",
+                    "a"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Jesus",
+        "lastWord": "omnia",
+        "characterPhraseNumber": 16,
+        "globalPhraseNumber": 16
+    },
+    {
+        "phrase": "quae ventura erant super eum processit",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "quae",
+                "syllableCount": 1,
+                "syllables": [
+                    "quae"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ventura",
+                "syllableCount": 3,
+                "syllables": [
+                    "ven",
+                    "tu",
+                    "ra"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "erant",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "rant"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "super",
+                "syllableCount": 2,
+                "syllables": [
+                    "su",
+                    "per"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "eum",
+                "syllableCount": 1,
+                "syllables": [
+                    "eum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "6": {
+                "word": "processit",
+                "syllableCount": 3,
+                "syllables": [
+                    "pro",
+                    "ces",
+                    "sit"
+                ],
+                "stressedSyllableIndex": 2
+            }
+        },
+        "firstWord": "quae",
+        "lastWord": "processit",
+        "characterPhraseNumber": 17,
+        "globalPhraseNumber": 17
+    },
+    {
+        "phrase": "et dixit eis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "dixit",
+                "syllableCount": 2,
+                "syllables": [
+                    "di",
+                    "xit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "eis",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "is"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "eis",
+        "characterPhraseNumber": 18,
+        "globalPhraseNumber": 18
+    },
+    {
+        "phrase": "Quem quaeritis",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Quem",
+                "syllableCount": 1,
+                "syllables": [
+                    "Quem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "quaeritis",
+                "syllableCount": 3,
+                "syllables": [
+                    "quae",
+                    "ri",
+                    "tis"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Quem",
+        "lastWord": "quaeritis",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 19
+    },
+    {
+        "phrase": "Responderunt ei",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Responderunt",
+                "syllableCount": 4,
+                "syllables": [
+                    "Res",
+                    "pon",
+                    "de",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "2": {
+                "word": "ei",
+                "syllableCount": 1,
+                "syllables": [
+                    "ei"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Responderunt",
+        "lastWord": "ei",
+        "characterPhraseNumber": 19,
+        "globalPhraseNumber": 20
+    },
+    {
+        "phrase": "Jesum Nazarenum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": {
+                "word": "Jesum",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "Nazarenum",
+                "syllableCount": 4,
+                "syllables": [
+                    "Na",
+                    "za",
+                    "re",
+                    "num"
+                ],
+                "stressedSyllableIndex": 2
+            }
+        },
+        "firstWord": "Jesum",
+        "lastWord": "Nazarenum",
+        "characterPhraseNumber": 1,
+        "globalPhraseNumber": 21
+    },
+    {
+        "phrase": "Dicit eis Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Dicit",
+                "syllableCount": 2,
+                "syllables": [
+                    "Di",
+                    "cit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "eis",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "is"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Dicit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 20,
+        "globalPhraseNumber": 22
+    },
+    {
+        "phrase": "Ego sum",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Ego",
+                "syllableCount": 2,
+                "syllables": [
+                    "E",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "sum",
+                "syllableCount": 1,
+                "syllables": [
+                    "sum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Ego",
+        "lastWord": "sum",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 23
+    },
+    {
+        "phrase": "Stabat autem et Judas",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Stabat",
+                "syllableCount": 2,
+                "syllables": [
+                    "Sta",
+                    "bat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "autem",
+                "syllableCount": 2,
+                "syllables": [
+                    "au",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "Judas",
+                "syllableCount": 2,
+                "syllables": [
+                    "Ju",
+                    "das"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Stabat",
+        "lastWord": "Judas",
+        "characterPhraseNumber": 21,
+        "globalPhraseNumber": 24
+    },
+    {
+        "phrase": "qui tradebat eum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "qui",
+                "syllableCount": 1,
+                "syllables": [
+                    "qui"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "tradebat",
+                "syllableCount": 3,
+                "syllables": [
+                    "tra",
+                    "de",
+                    "bat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "eum",
+                "syllableCount": 1,
+                "syllables": [
+                    "eum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "qui",
+        "lastWord": "eum",
+        "characterPhraseNumber": 22,
+        "globalPhraseNumber": 25
+    },
+    {
+        "phrase": "cum ipsis",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "cum",
+                "syllableCount": 1,
+                "syllables": [
+                    "cum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ipsis",
+                "syllableCount": 2,
+                "syllables": [
+                    "ip",
+                    "sis"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "cum",
+        "lastWord": "ipsis",
+        "characterPhraseNumber": 23,
+        "globalPhraseNumber": 26
+    },
+    {
+        "phrase": "Ut ergo dixit eis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Ut",
+                "syllableCount": 1,
+                "syllables": [
+                    "Ut"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "dixit",
+                "syllableCount": 2,
+                "syllables": [
+                    "di",
+                    "xit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "eis",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "is"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Ut",
+        "lastWord": "eis",
+        "characterPhraseNumber": 24,
+        "globalPhraseNumber": 27
+    },
+    {
+        "phrase": "Ego sum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Ego",
+                "syllableCount": 2,
+                "syllables": [
+                    "E",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "sum",
+                "syllableCount": 1,
+                "syllables": [
+                    "sum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Ego",
+        "lastWord": "sum",
+        "characterPhraseNumber": 25,
+        "globalPhraseNumber": 28
+    },
+    {
+        "phrase": "abierunt retrorsum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "abierunt",
+                "syllableCount": 4,
+                "syllables": [
+                    "a",
+                    "bi",
+                    "e",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "2": {
+                "word": "retrorsum",
+                "syllableCount": 3,
+                "syllables": [
+                    "re",
+                    "tror",
+                    "sum"
+                ],
+                "stressedSyllableIndex": 2
+            }
+        },
+        "firstWord": "abierunt",
+        "lastWord": "retrorsum",
+        "characterPhraseNumber": 26,
+        "globalPhraseNumber": 29
+    },
+    {
+        "phrase": "et ceciderunt in terram",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ceciderunt",
+                "syllableCount": 4,
+                "syllables": [
+                    "ce",
+                    "ci",
+                    "de",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "in",
+                "syllableCount": 1,
+                "syllables": [
+                    "in"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "terram",
+                "syllableCount": 2,
+                "syllables": [
+                    "ter",
+                    "ram"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "terram",
+        "characterPhraseNumber": 27,
+        "globalPhraseNumber": 30
+    },
+    {
+        "phrase": "Iterum ergo interrogavit eos",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Iterum",
+                "syllableCount": 3,
+                "syllables": [
+                    "I",
+                    "te",
+                    "rum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "interrogavit",
+                "syllableCount": 5,
+                "syllables": [
+                    "in",
+                    "ter",
+                    "ro",
+                    "ga",
+                    "vit"
+                ],
+                "stressedSyllableIndex": 3
+            },
+            "4": {
+                "word": "eos",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "os"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Iterum",
+        "lastWord": "eos",
+        "characterPhraseNumber": 28,
+        "globalPhraseNumber": 31
+    },
+    {
+        "phrase": "Quem quaeritis",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Quem",
+                "syllableCount": 1,
+                "syllables": [
+                    "Quem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "quaeritis",
+                "syllableCount": 3,
+                "syllables": [
+                    "quae",
+                    "ri",
+                    "tis"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Quem",
+        "lastWord": "quaeritis",
+        "characterPhraseNumber": 3,
+        "globalPhraseNumber": 32
+    },
+    {
+        "phrase": "Illi autem dixerunt",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Illi",
+                "syllableCount": 2,
+                "syllables": [
+                    "Il",
+                    "li"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "autem",
+                "syllableCount": 2,
+                "syllables": [
+                    "au",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "dixerunt",
+                "syllableCount": 3,
+                "syllables": [
+                    "di",
+                    "xe",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Illi",
+        "lastWord": "dixerunt",
+        "characterPhraseNumber": 29,
+        "globalPhraseNumber": 33
+    },
+    {
+        "phrase": "Jesum Nazarenum",
+        "punctuation": ".",
+        "character": "CHORUS",
+        "wordOrder": {
+            "1": {
+                "word": "Jesum",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "Nazarenum",
+                "syllableCount": 4,
+                "syllables": [
+                    "Na",
+                    "za",
+                    "re",
+                    "num"
+                ],
+                "stressedSyllableIndex": 2
+            }
+        },
+        "firstWord": "Jesum",
+        "lastWord": "Nazarenum",
+        "characterPhraseNumber": 2,
+        "globalPhraseNumber": 34
+    },
+    {
+        "phrase": "Respondit Jesus",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Respondit",
+                "syllableCount": 3,
+                "syllables": [
+                    "Res",
+                    "pon",
+                    "dit"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "2": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Respondit",
+        "lastWord": "Jesus",
+        "characterPhraseNumber": 30,
+        "globalPhraseNumber": 35
+    },
+    {
+        "phrase": "Dixi vobis",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Dixi",
+                "syllableCount": 2,
+                "syllables": [
+                    "Di",
+                    "xi"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "vobis",
+                "syllableCount": 2,
+                "syllables": [
+                    "vo",
+                    "bis"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Dixi",
+        "lastWord": "vobis",
+        "characterPhraseNumber": 4,
+        "globalPhraseNumber": 36
+    },
+    {
+        "phrase": "quia ego sum",
+        "punctuation": ":",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "quia",
+                "syllableCount": 1,
+                "syllables": [
+                    "quia"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ego",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "sum",
+                "syllableCount": 1,
+                "syllables": [
+                    "sum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "quia",
+        "lastWord": "sum",
+        "characterPhraseNumber": 5,
+        "globalPhraseNumber": 37
+    },
+    {
+        "phrase": "Si ergo me quaeritis",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Si",
+                "syllableCount": 1,
+                "syllables": [
+                    "Si"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "me",
+                "syllableCount": 1,
+                "syllables": [
+                    "me"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "quaeritis",
+                "syllableCount": 3,
+                "syllables": [
+                    "quae",
+                    "ri",
+                    "tis"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Si",
+        "lastWord": "quaeritis",
+        "characterPhraseNumber": 6,
+        "globalPhraseNumber": 38
+    },
+    {
+        "phrase": "sinite hos abire",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "sinite",
+                "syllableCount": 3,
+                "syllables": [
+                    "si",
+                    "ni",
+                    "te"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "hos",
+                "syllableCount": 1,
+                "syllables": [
+                    "hos"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "abire",
+                "syllableCount": 3,
+                "syllables": [
+                    "a",
+                    "bi",
+                    "re"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "sinite",
+        "lastWord": "abire",
+        "characterPhraseNumber": 7,
+        "globalPhraseNumber": 39
+    },
+    {
+        "phrase": "Ut impleretur sermo",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Ut",
+                "syllableCount": 1,
+                "syllables": [
+                    "Ut"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "impleretur",
+                "syllableCount": 4,
+                "syllables": [
+                    "im",
+                    "ple",
+                    "re",
+                    "tur"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "sermo",
+                "syllableCount": 2,
+                "syllables": [
+                    "ser",
+                    "mo"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Ut",
+        "lastWord": "sermo",
+        "characterPhraseNumber": 31,
+        "globalPhraseNumber": 40
+    },
+    {
+        "phrase": "quem dixit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "quem",
+                "syllableCount": 1,
+                "syllables": [
+                    "quem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "dixit",
+                "syllableCount": 2,
+                "syllables": [
+                    "di",
+                    "xit"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "quem",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 32,
+        "globalPhraseNumber": 41
+    },
+    {
+        "phrase": "Quia quos dedisti mihi",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Quia",
+                "syllableCount": 1,
+                "syllables": [
+                    "Quia"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "quos",
+                "syllableCount": 1,
+                "syllables": [
+                    "quos"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "dedisti",
+                "syllableCount": 3,
+                "syllables": [
+                    "de",
+                    "dis",
+                    "ti"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "4": {
+                "word": "mihi",
+                "syllableCount": 2,
+                "syllables": [
+                    "mi",
+                    "hi"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Quia",
+        "lastWord": "mihi",
+        "characterPhraseNumber": 33,
+        "globalPhraseNumber": 42
+    },
+    {
+        "phrase": "non perdidi ex eis quemquam",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "non",
+                "syllableCount": 1,
+                "syllables": [
+                    "non"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "perdidi",
+                "syllableCount": 3,
+                "syllables": [
+                    "per",
+                    "di",
+                    "di"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "ex",
+                "syllableCount": 1,
+                "syllables": [
+                    "ex"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "eis",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "is"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "quemquam",
+                "syllableCount": 2,
+                "syllables": [
+                    "quem",
+                    "quam"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "non",
+        "lastWord": "quemquam",
+        "characterPhraseNumber": 34,
+        "globalPhraseNumber": 43
+    },
+    {
+        "phrase": "Simon ergo Petrus habens gladium eduxit eum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Simon",
+                "syllableCount": 2,
+                "syllables": [
+                    "Si",
+                    "mon"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "Petrus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Pe",
+                    "trus"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "habens",
+                "syllableCount": 2,
+                "syllables": [
+                    "ha",
+                    "bens"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "gladium",
+                "syllableCount": 3,
+                "syllables": [
+                    "gla",
+                    "di",
+                    "um"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "6": {
+                "word": "eduxit",
+                "syllableCount": 3,
+                "syllables": [
+                    "e",
+                    "du",
+                    "xit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "7": {
+                "word": "eum",
+                "syllableCount": 1,
+                "syllables": [
+                    "eum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Simon",
+        "lastWord": "eum",
+        "characterPhraseNumber": 35,
+        "globalPhraseNumber": 44
+    },
+    {
+        "phrase": "et percussit pontificis servum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "percussit",
+                "syllableCount": 3,
+                "syllables": [
+                    "per",
+                    "cus",
+                    "sit"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "pontificis",
+                "syllableCount": 4,
+                "syllables": [
+                    "pon",
+                    "ti",
+                    "fi",
+                    "cis"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "4": {
+                "word": "servum",
+                "syllableCount": 2,
+                "syllables": [
+                    "ser",
+                    "vum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "servum",
+        "characterPhraseNumber": 36,
+        "globalPhraseNumber": 45
+    },
+    {
+        "phrase": "et abscidit auriculam ejus dexteram",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "abscidit",
+                "syllableCount": 3,
+                "syllables": [
+                    "ab",
+                    "sci",
+                    "dit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "auriculam",
+                "syllableCount": 4,
+                "syllables": [
+                    "au",
+                    "ri",
+                    "cu",
+                    "lam"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "4": {
+                "word": "ejus",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "jus"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "dexteram",
+                "syllableCount": 3,
+                "syllables": [
+                    "dex",
+                    "te",
+                    "ram"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "dexteram",
+        "characterPhraseNumber": 37,
+        "globalPhraseNumber": 46
+    },
+    {
+        "phrase": "Erat autem nomen servo Malchus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Erat",
+                "syllableCount": 2,
+                "syllables": [
+                    "E",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "autem",
+                "syllableCount": 2,
+                "syllables": [
+                    "au",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "nomen",
+                "syllableCount": 2,
+                "syllables": [
+                    "no",
+                    "men"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "servo",
+                "syllableCount": 2,
+                "syllables": [
+                    "ser",
+                    "vo"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "Malchus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Mal",
+                    "chus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Erat",
+        "lastWord": "Malchus",
+        "characterPhraseNumber": 38,
+        "globalPhraseNumber": 47
+    },
+    {
+        "phrase": "Dixit ergo Jesus Petro",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Dixit",
+                "syllableCount": 2,
+                "syllables": [
+                    "Di",
+                    "xit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "Petro",
+                "syllableCount": 2,
+                "syllables": [
+                    "Pe",
+                    "tro"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Dixit",
+        "lastWord": "Petro",
+        "characterPhraseNumber": 39,
+        "globalPhraseNumber": 48
+    },
+    {
+        "phrase": "Mitte gladium tuum in vaginam",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Mitte",
+                "syllableCount": 2,
+                "syllables": [
+                    "Mit",
+                    "te"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "gladium",
+                "syllableCount": 3,
+                "syllables": [
+                    "gla",
+                    "di",
+                    "um"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "tuum",
+                "syllableCount": 2,
+                "syllables": [
+                    "tu",
+                    "um"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "in",
+                "syllableCount": 1,
+                "syllables": [
+                    "in"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "vaginam",
+                "syllableCount": 3,
+                "syllables": [
+                    "va",
+                    "gi",
+                    "nam"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Mitte",
+        "lastWord": "vaginam",
+        "characterPhraseNumber": 8,
+        "globalPhraseNumber": 49
+    },
+    {
+        "phrase": "Calicem",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Calicem",
+                "syllableCount": 3,
+                "syllables": [
+                    "Ca",
+                    "li",
+                    "cem"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Calicem",
+        "lastWord": "Calicem",
+        "characterPhraseNumber": 9,
+        "globalPhraseNumber": 50
+    },
+    {
+        "phrase": "quem dedit mihi Pater",
+        "punctuation": ",",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "quem",
+                "syllableCount": 1,
+                "syllables": [
+                    "quem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "dedit",
+                "syllableCount": 2,
+                "syllables": [
+                    "de",
+                    "dit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "mihi",
+                "syllableCount": 2,
+                "syllables": [
+                    "mi",
+                    "hi"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "Pater",
+                "syllableCount": 2,
+                "syllables": [
+                    "Pa",
+                    "ter"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "quem",
+        "lastWord": "Pater",
+        "characterPhraseNumber": 10,
+        "globalPhraseNumber": 51
+    },
+    {
+        "phrase": "non bibam illum",
+        "punctuation": "?",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "non",
+                "syllableCount": 1,
+                "syllables": [
+                    "non"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "bibam",
+                "syllableCount": 2,
+                "syllables": [
+                    "bi",
+                    "bam"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "illum",
+                "syllableCount": 2,
+                "syllables": [
+                    "il",
+                    "lum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "non",
+        "lastWord": "illum",
+        "characterPhraseNumber": 11,
+        "globalPhraseNumber": 52
+    },
+    {
+        "phrase": "Cohors ergo",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Cohors",
+                "syllableCount": 2,
+                "syllables": [
+                    "Co",
+                    "hors"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Cohors",
+        "lastWord": "ergo",
+        "characterPhraseNumber": 40,
+        "globalPhraseNumber": 53
+    },
+    {
+        "phrase": "et tribunus",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "tribunus",
+                "syllableCount": 3,
+                "syllables": [
+                    "tri",
+                    "bu",
+                    "nus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "tribunus",
+        "characterPhraseNumber": 41,
+        "globalPhraseNumber": 54
+    },
+    {
+        "phrase": "et ministri Judaeorum comprehenderunt Jesum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ministri",
+                "syllableCount": 3,
+                "syllables": [
+                    "mi",
+                    "nis",
+                    "tri"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "Judaeorum",
+                "syllableCount": 4,
+                "syllables": [
+                    "Ju",
+                    "dae",
+                    "o",
+                    "rum"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "4": {
+                "word": "comprehenderunt",
+                "syllableCount": 5,
+                "syllables": [
+                    "com",
+                    "pre",
+                    "hen",
+                    "de",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 3
+            },
+            "5": {
+                "word": "Jesum",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "Jesum",
+        "characterPhraseNumber": 42,
+        "globalPhraseNumber": 55
+    },
+    {
+        "phrase": "et ligaverunt eum",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "et",
+                "syllableCount": 1,
+                "syllables": [
+                    "et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ligaverunt",
+                "syllableCount": 4,
+                "syllables": [
+                    "li",
+                    "ga",
+                    "ve",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "eum",
+                "syllableCount": 1,
+                "syllables": [
+                    "eum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "et",
+        "lastWord": "eum",
+        "characterPhraseNumber": 43,
+        "globalPhraseNumber": 56
+    },
+    {
+        "phrase": "Et adduxerunt eum ad Annam primum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Et",
+                "syllableCount": 1,
+                "syllables": [
+                    "Et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "adduxerunt",
+                "syllableCount": 4,
+                "syllables": [
+                    "ad",
+                    "du",
+                    "xe",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "eum",
+                "syllableCount": 1,
+                "syllables": [
+                    "eum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "ad",
+                "syllableCount": 1,
+                "syllables": [
+                    "ad"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "Annam",
+                "syllableCount": 2,
+                "syllables": [
+                    "An",
+                    "nam"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "6": {
+                "word": "primum",
+                "syllableCount": 2,
+                "syllables": [
+                    "pri",
+                    "mum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Et",
+        "lastWord": "primum",
+        "characterPhraseNumber": 44,
+        "globalPhraseNumber": 57
+    },
+    {
+        "phrase": "erat enim socer Caiphae",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "erat",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "enim",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "nim"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "socer",
+                "syllableCount": 2,
+                "syllables": [
+                    "so",
+                    "cer"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "Caiphae",
+                "syllableCount": 2,
+                "syllables": [
+                    "Ca",
+                    "iphae"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "erat",
+        "lastWord": "Caiphae",
+        "characterPhraseNumber": 45,
+        "globalPhraseNumber": 58
+    },
+    {
+        "phrase": "qui erat pontifex anni illius",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "qui",
+                "syllableCount": 1,
+                "syllables": [
+                    "qui"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "erat",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "pontifex",
+                "syllableCount": 3,
+                "syllables": [
+                    "pon",
+                    "ti",
+                    "fex"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "anni",
+                "syllableCount": 2,
+                "syllables": [
+                    "an",
+                    "ni"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "illius",
+                "syllableCount": 3,
+                "syllables": [
+                    "il",
+                    "li",
+                    "us"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "qui",
+        "lastWord": "illius",
+        "characterPhraseNumber": 46,
+        "globalPhraseNumber": 59
+    },
+    {
+        "phrase": "Erat autem Caiphas",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Erat",
+                "syllableCount": 2,
+                "syllables": [
+                    "E",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "autem",
+                "syllableCount": 2,
+                "syllables": [
+                    "au",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "Caiphas",
+                "syllableCount": 2,
+                "syllables": [
+                    "Ca",
+                    "iphas"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Erat",
+        "lastWord": "Caiphas",
+        "characterPhraseNumber": 47,
+        "globalPhraseNumber": 60
+    },
+    {
+        "phrase": "qui consilium dederat Judaeis",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "qui",
+                "syllableCount": 1,
+                "syllables": [
+                    "qui"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "consilium",
+                "syllableCount": 4,
+                "syllables": [
+                    "con",
+                    "si",
+                    "li",
+                    "um"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "dederat",
+                "syllableCount": 3,
+                "syllables": [
+                    "de",
+                    "de",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "Judaeis",
+                "syllableCount": 2,
+                "syllables": [
+                    "Ju",
+                    "daeis"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "qui",
+        "lastWord": "Judaeis",
+        "characterPhraseNumber": 48,
+        "globalPhraseNumber": 61
+    },
+    {
+        "phrase": "Quia expedit",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Quia",
+                "syllableCount": 1,
+                "syllables": [
+                    "Quia"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "expedit",
+                "syllableCount": 3,
+                "syllables": [
+                    "ex",
+                    "pe",
+                    "dit"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Quia",
+        "lastWord": "expedit",
+        "characterPhraseNumber": 49,
+        "globalPhraseNumber": 62
+    },
+    {
+        "phrase": "unum hominem mori pro populo",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "unum",
+                "syllableCount": 2,
+                "syllables": [
+                    "u",
+                    "num"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "hominem",
+                "syllableCount": 3,
+                "syllables": [
+                    "ho",
+                    "mi",
+                    "nem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "mori",
+                "syllableCount": 2,
+                "syllables": [
+                    "mo",
+                    "ri"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "pro",
+                "syllableCount": 1,
+                "syllables": [
+                    "pro"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "populo",
+                "syllableCount": 3,
+                "syllables": [
+                    "po",
+                    "pu",
+                    "lo"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "unum",
+        "lastWord": "populo",
+        "characterPhraseNumber": 50,
+        "globalPhraseNumber": 63
+    }
+]

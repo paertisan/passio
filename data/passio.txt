@@ -228,7 +228,7 @@ CHORUS:
 Si hunc dimittis, non es amicus Caesaris. Omnis enim, qui se regem facit, contradicit Caesari.
 
 EVANGELISTA:
-Pilatus autem cum audisset hos sermones, adduxit foras Jesum: et sedit pro tribunali, in loco, qui dicitur Lithostrotos, Hebraice autem Gabbatha. Erat autem Parasceve Paschae, hora quasi sexta et dicit Judaeis:
+Pilatus autem cum audisset hos sermones, adduxit foras Jesum: et sedit pro tribunali, in loco, qui dicitur Lithostrotos, Hebraice autem Gabbatha. Erat autem Parasceve Paschae, hora quasi sexta, et dicit Judaeis:
 
 PILATUS:
 Ecce rex vester.
@@ -252,7 +252,7 @@ CHORUS:
 Non habemus regem, nisi Caesarem.
 
 EVANGELISTA:
-Tunc ergo tradidit eis illum, ut crucifigeretur. Susceperunt autem Jesum, et eduxerunt. Et bajulans sibi crucem exivit in eum, qui dicitur Calvariae, locum, Hebraice autem Golgotha: ubi crucifixerunt eum, et cum eo alios duos hinc, et hinc medium autem Jesum. Scripsit autem et titulum Pilatus: et posuit super crucem. Erat autem scriptum: Jesus Nazarenus, Rex Judaeorum. Hunc ergo titulum multi Judaeorum legerunt; quia prope civitatem erat locus, ubi crucifixus est Jesus; et erat scriptum Hebraice, Graece, et Latine. Dicebant ergo Pilato pontifices Judaeorum:
+Tunc ergo tradidit eis illum ut crucifigeretur. Susceperunt autem Jesum, et eduxerunt. Et bajulans sibi crucem exivit in eum, qui dicitur Calvariae, locum, Hebraice autem Golgotha: ubi crucifixerunt eum, et cum eo alios duos hinc, et hinc medium autem Jesum. Scripsit autem et titulum Pilatus: et posuit super crucem. Erat autem scriptum: Jesus Nazarenus, Rex Judaeorum. Hunc ergo titulum multi Judaeorum legerunt; quia prope civitatem erat locus, ubi crucifixus est Jesus; et erat scriptum Hebraice, Graece, et Latine. Dicebant ergo Pilato pontifices Judaeorum:
 
 CHORUS:
 Noli scribere, Rex Judaeorum, sed quia ipse dixit: Rex sum Judaeorum.

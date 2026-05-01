@@ -5,13 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dacd9153-2c3e-4bb4-afaf-2bb52efc4fa4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/utils/splitter.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/passio.txt" beforeDir="false" afterPath="$PROJECT_DIR$/data/passio.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/minimal_xml_example.xml" beforeDir="false" afterPath="$PROJECT_DIR$/minimal_xml_example.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/output/output.json" beforeDir="false" afterPath="$PROJECT_DIR$/output/output.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/output/test.svg" beforeDir="false" afterPath="$PROJECT_DIR$/output/test.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/output/test.xml" beforeDir="false" afterPath="$PROJECT_DIR$/output/test.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test_render.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_render.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -133,7 +131,7 @@
       <workItem from="1777569432638" duration="91000" />
       <workItem from="1777569574397" duration="7642000" />
       <workItem from="1777582177544" duration="9277000" />
-      <workItem from="1777591799693" duration="1256000" />
+      <workItem from="1777591799693" duration="4630000" />
     </task>
     <servers />
   </component>

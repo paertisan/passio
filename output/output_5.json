@@ -1,0 +1,525 @@
+[
+    {
+        "phrase": "Postea sciens Jesus quia omnia consummata sunt",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Postea",
+                "syllableCount": 3,
+                "syllables": [
+                    "Pos",
+                    "te",
+                    "a"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "sciens",
+                "syllableCount": 2,
+                "syllables": [
+                    "sci",
+                    "ens"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "quia",
+                "syllableCount": 1,
+                "syllables": [
+                    "quia"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "omnia",
+                "syllableCount": 3,
+                "syllables": [
+                    "om",
+                    "ni",
+                    "a"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "6": {
+                "word": "consummata",
+                "syllableCount": 4,
+                "syllables": [
+                    "con",
+                    "sum",
+                    "ma",
+                    "ta"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "7": {
+                "word": "sunt",
+                "syllableCount": 1,
+                "syllables": [
+                    "sunt"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Postea",
+        "lastWord": "sunt",
+        "characterPhraseNumber": 201,
+        "globalPhraseNumber": 308
+    },
+    {
+        "phrase": "ut consummaretur Scriptura",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "ut",
+                "syllableCount": 1,
+                "syllables": [
+                    "ut"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "consummaretur",
+                "syllableCount": 5,
+                "syllables": [
+                    "con",
+                    "sum",
+                    "ma",
+                    "re",
+                    "tur"
+                ],
+                "stressedSyllableIndex": 3
+            },
+            "3": {
+                "word": "Scriptura",
+                "syllableCount": 3,
+                "syllables": [
+                    "Scrip",
+                    "tu",
+                    "ra"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "ut",
+        "lastWord": "Scriptura",
+        "characterPhraseNumber": 202,
+        "globalPhraseNumber": 309
+    },
+    {
+        "phrase": "dicit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "dicit",
+                "syllableCount": 2,
+                "syllables": [
+                    "di",
+                    "cit"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "dicit",
+        "lastWord": "dicit",
+        "characterPhraseNumber": 203,
+        "globalPhraseNumber": 310
+    },
+    {
+        "phrase": "Sitio",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Sitio",
+                "syllableCount": 3,
+                "syllables": [
+                    "Si",
+                    "ti",
+                    "o"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Sitio",
+        "lastWord": "Sitio",
+        "characterPhraseNumber": 46,
+        "globalPhraseNumber": 311
+    },
+    {
+        "phrase": "Vas ergo erat positum aceto plenum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Vas",
+                "syllableCount": 1,
+                "syllables": [
+                    "Vas"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "erat",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "rat"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "positum",
+                "syllableCount": 3,
+                "syllables": [
+                    "po",
+                    "si",
+                    "tum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "aceto",
+                "syllableCount": 3,
+                "syllables": [
+                    "a",
+                    "ce",
+                    "to"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "6": {
+                "word": "plenum",
+                "syllableCount": 2,
+                "syllables": [
+                    "ple",
+                    "num"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Vas",
+        "lastWord": "plenum",
+        "characterPhraseNumber": 204,
+        "globalPhraseNumber": 312
+    },
+    {
+        "phrase": "Illi autem spongiam plenam aceto",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Illi",
+                "syllableCount": 2,
+                "syllables": [
+                    "Il",
+                    "li"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "autem",
+                "syllableCount": 2,
+                "syllables": [
+                    "au",
+                    "tem"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "spongiam",
+                "syllableCount": 3,
+                "syllables": [
+                    "spon",
+                    "gi",
+                    "am"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "plenam",
+                "syllableCount": 2,
+                "syllables": [
+                    "ple",
+                    "nam"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "aceto",
+                "syllableCount": 3,
+                "syllables": [
+                    "a",
+                    "ce",
+                    "to"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Illi",
+        "lastWord": "aceto",
+        "characterPhraseNumber": 205,
+        "globalPhraseNumber": 313
+    },
+    {
+        "phrase": "hyssopo circumponentes",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "hyssopo",
+                "syllableCount": 3,
+                "syllables": [
+                    "hys",
+                    "so",
+                    "po"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "circumponentes",
+                "syllableCount": 5,
+                "syllables": [
+                    "cir",
+                    "cum",
+                    "po",
+                    "nen",
+                    "tes"
+                ],
+                "stressedSyllableIndex": 4
+            }
+        },
+        "firstWord": "hyssopo",
+        "lastWord": "circumponentes",
+        "characterPhraseNumber": 206,
+        "globalPhraseNumber": 314
+    },
+    {
+        "phrase": "obtulerunt ori ejus",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "obtulerunt",
+                "syllableCount": 4,
+                "syllables": [
+                    "ob",
+                    "tu",
+                    "le",
+                    "runt"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "2": {
+                "word": "ori",
+                "syllableCount": 2,
+                "syllables": [
+                    "o",
+                    "ri"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "ejus",
+                "syllableCount": 2,
+                "syllables": [
+                    "e",
+                    "jus"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "obtulerunt",
+        "lastWord": "ejus",
+        "characterPhraseNumber": 207,
+        "globalPhraseNumber": 315
+    },
+    {
+        "phrase": "Cum ergo accepisset Jesus acetum",
+        "punctuation": ",",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Cum",
+                "syllableCount": 1,
+                "syllables": [
+                    "Cum"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "ergo",
+                "syllableCount": 2,
+                "syllables": [
+                    "er",
+                    "go"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "3": {
+                "word": "accepisset",
+                "syllableCount": 4,
+                "syllables": [
+                    "ac",
+                    "ce",
+                    "pis",
+                    "set"
+                ],
+                "stressedSyllableIndex": 3
+            },
+            "4": {
+                "word": "Jesus",
+                "syllableCount": 2,
+                "syllables": [
+                    "Je",
+                    "sus"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "acetum",
+                "syllableCount": 3,
+                "syllables": [
+                    "a",
+                    "ce",
+                    "tum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Cum",
+        "lastWord": "acetum",
+        "characterPhraseNumber": 208,
+        "globalPhraseNumber": 316
+    },
+    {
+        "phrase": "dixit",
+        "punctuation": ":",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "dixit",
+                "syllableCount": 2,
+                "syllables": [
+                    "di",
+                    "xit"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "dixit",
+        "lastWord": "dixit",
+        "characterPhraseNumber": 209,
+        "globalPhraseNumber": 317
+    },
+    {
+        "phrase": "Consummatum est",
+        "punctuation": ".",
+        "character": "JESUS",
+        "wordOrder": {
+            "1": {
+                "word": "Consummatum",
+                "syllableCount": 4,
+                "syllables": [
+                    "Con",
+                    "sum",
+                    "ma",
+                    "tum"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "2": {
+                "word": "est",
+                "syllableCount": 1,
+                "syllables": [
+                    "est"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Consummatum",
+        "lastWord": "est",
+        "characterPhraseNumber": 47,
+        "globalPhraseNumber": 318
+    },
+    {
+        "phrase": "Et inclinato capite tradidit spiritum",
+        "punctuation": ".",
+        "character": "EVANGELISTA",
+        "wordOrder": {
+            "1": {
+                "word": "Et",
+                "syllableCount": 1,
+                "syllables": [
+                    "Et"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "2": {
+                "word": "inclinato",
+                "syllableCount": 4,
+                "syllables": [
+                    "in",
+                    "cli",
+                    "na",
+                    "to"
+                ],
+                "stressedSyllableIndex": 2
+            },
+            "3": {
+                "word": "capite",
+                "syllableCount": 3,
+                "syllables": [
+                    "ca",
+                    "pi",
+                    "te"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "4": {
+                "word": "tradidit",
+                "syllableCount": 3,
+                "syllables": [
+                    "tra",
+                    "di",
+                    "dit"
+                ],
+                "stressedSyllableIndex": 1
+            },
+            "5": {
+                "word": "spiritum",
+                "syllableCount": 3,
+                "syllables": [
+                    "spi",
+                    "ri",
+                    "tum"
+                ],
+                "stressedSyllableIndex": 1
+            }
+        },
+        "firstWord": "Et",
+        "lastWord": "spiritum",
+        "characterPhraseNumber": 210,
+        "globalPhraseNumber": 319
+    }
+]

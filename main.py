@@ -3,6 +3,7 @@ import logging
 import os
 from typing import List
 
+from utils.splitter import split_phrases_by_evangelista
 from utils.text_parsing.characters import parse_script_blocks
 from utils.text_parsing.counters import add_phrase_counts
 from utils.text_parsing.models import Phrase
@@ -51,6 +52,18 @@ def main() -> None:
     except IOError as e:
         logging.error(f"Failed to write output file: {e}")
 
+    chunks = split_phrases_by_evangelista(final_data, chunk_size=50)
+
+    for filename, chunk_phrases in chunks.items():
+        chunk_path = os.path.join(output_dir, filename)
+        try:
+            with open(chunk_path, "w", encoding="utf-8") as file:
+                # Convert Phrase objects to dictionaries
+                chunk_json = [p.to_dict() for p in chunk_phrases]
+                json.dump(chunk_json, file, indent=4, ensure_ascii=False)
+            logging.info(f"Section saved to {chunk_path}")
+        except IOError as e:
+            logging.error(f"Failed to write chunk {filename}: {e}")
 
 if __name__ == "__main__":
     main()
