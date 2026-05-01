@@ -1,7 +1,7 @@
 import os
 import verovio
 
-verovio.enableLog(verovio.LOG_OFF)
+# verovio.enableLog(verovio.LOG_OFF)
 
 def test_musicxml_pipeline():
     # 1. Load the minimal, valid MusicXML from file
@@ -25,6 +25,7 @@ def test_musicxml_pipeline():
 
     # --- A4 Paper Configuration ---
     tk.setOptions({
+        "pageMarginLeft": 500,  # Increase this value to push names left
         "landscape": True,
         "scale": 1000
     })

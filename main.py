@@ -14,7 +14,7 @@ logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
 def main() -> None:
     """Main execution point for the Latin Text Parser."""
-    input_file = os.path.join("data", "input.txt")
+    input_file = os.path.join("data", "passio.txt")
     output_dir = "output"
     output_file = os.path.join(output_dir, "output.json")
 

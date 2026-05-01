@@ -3,8 +3,8 @@
 <score-partwise version="3.0">
   <part-list>
     <part-group type="start" number="1">
-      <group-name>Evangelisti</group-name>
       <group-symbol>bracket</group-symbol>
+      <group-barline>yes</group-barline>
     </part-group>
     <score-part id="P1">
       <part-name>Soprano</part-name>
@@ -28,10 +28,12 @@
         <key>
           <fifths>0</fifths>
         </key>
-        <time>
-          <beats>2</beats>
-          <beat-type>4</beat-type>
-        </time>
+        <attributes>
+          <time print-object="yes" location="above">
+            <beats>2</beats>
+            <beat-type>4</beat-type>
+          </time>
+        </attributes>
         <clef>
           <sign>G</sign>
           <line>2</line>
@@ -42,9 +44,6 @@
         <duration>8</duration>
         <voice>1</voice>
       </note>
-      <barline location="right">
-        <bar-style>dashed</bar-style>
-      </barline>
     </measure>
     <measure number="2">
       <attributes>
@@ -116,9 +115,6 @@
         <duration>8</duration>
         <voice>1</voice>
       </note>
-      <barline location="right">
-        <bar-style>dashed</bar-style>
-      </barline>
     </measure>
     <measure number="2">
       <attributes>
@@ -191,9 +187,6 @@
         <duration>8</duration>
         <voice>1</voice>
       </note>
-      <barline location="right">
-        <bar-style>dashed</bar-style>
-      </barline>
     </measure>
     <measure number="2">
       <attributes>
@@ -281,9 +274,6 @@
           <text>Haec</text>
         </lyric>
       </note>
-      <barline location="right">
-        <bar-style>dashed</bar-style>
-      </barline>
     </measure>
     <measure number="2">
       <attributes>
